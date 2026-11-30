@@ -1,6 +1,6 @@
 export const DRYWALL_BASE = '/servicos/drywall-gesso-fechamentos';
 export const DRYWALL_SITE = 'https://www.decorartdivisorias.com.br';
-export const DRYWALL_WHATSAPP = 'https://wa.me/5541996646761?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Engeum%20e%20quero%20um%20or%C3%A7amento%20para%20drywall%20e%20gesso.';
+export const DRYWALL_REFERRAL_URL = 'https://engeumengenharia.com.br/';
 export const DRYWALL_SERVICES = [
   {
     "slug": "instalacao-de-drywall",

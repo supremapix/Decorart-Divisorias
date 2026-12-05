@@ -29,10 +29,10 @@ const panel = 'rounded-2xl border border-slate-200 bg-white p-5 sm:p-6';
 const linkFocus = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-600';
 
 function QuoteLink({ compact = false }: { compact?: boolean }) {
-  return <a href={DRYWALL_WHATSAPP} target="_blank" rel="noopener noreferrer" aria-label={label}
+  return <div><a href={DRYWALL_WHATSAPP} target="_blank" rel="noopener noreferrer" aria-label={label}
     className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-amber-300 px-4 py-3 text-sm font-bold text-slate-950 hover:bg-amber-200 ${linkFocus}`}>
     <MessageCircle size={19} aria-hidden="true" /> {compact ? 'Pedir orçamento' : 'Pedir orçamento pelo WhatsApp'}
-  </a>;
+  </a>{!compact && (<p data-engeum-duvidas className="mt-3 text-sm leading-relaxed">Dúvidas? <a href="https://engeumengenharia.com.br/" target="_blank" rel="noopener noreferrer" style={{textDecoration:"underline"}}>Site oficial da Engeum</a> · <a href="mailto:contato@engeumengenharia.com.br" style={{textDecoration:"underline",overflowWrap:"anywhere"}}>contato@engeumengenharia.com.br</a></p>)}</div>;
 }
 
 function Art({ theme, priority = false }: { theme: ArtKey; priority?: boolean }) {

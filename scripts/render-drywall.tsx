@@ -34,7 +34,7 @@ for (const {path, file, service} of routes) {
       !sitemap.includes('<loc>' + canonical + '</loc>') ||
       !rewriteRules.some(rule => rule.source === path && rule.destination === destination)) throw new Error('SEO or route mismatch: ' + path);
   const links = Array.from(body.matchAll(/href="((?:https:\/\/wa\.me\/|mailto:|tel:)[^"]+)"/g), match => match[1].replace(/&amp;/g, '&'));
-  if (links.length < 3 || links.some(href => href !== DRYWALL_WHATSAPP)) throw new Error('Contact scope mismatch: ' + path);
+  if (links.filter(href => href === DRYWALL_WHATSAPP).length < 3 || !links.includes('mailto:contato@engeumengenharia.com.br') || links.some(href => href !== DRYWALL_WHATSAPP && href !== 'mailto:contato@engeumengenharia.com.br') || !body.includes('href="https://engeumengenharia.com.br/"')) throw new Error('Contact scope mismatch: ' + path);
   const assets = Array.from(body.matchAll(/src="(\/imagens\/drywall\/[^"]+)"/g), match => match[1]);
   if (!assets.length || assets.some(asset => !existsSync('dist' + asset))) throw new Error('Missing illustration: ' + path);
   if ((body.match(/<h1(?:>| )/g) || []).length !== 1 || !body.includes('Imagem ilustrativa gerada por IA')) throw new Error('Content markup missing: ' + path);

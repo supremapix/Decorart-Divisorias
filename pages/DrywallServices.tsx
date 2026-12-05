@@ -1,8 +1,8 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
-import { ArrowLeft, ArrowRight, ChevronUp, ExternalLink } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ChevronUp, MessageCircle } from 'lucide-react';
 import { Logo } from '../components/Logo';
-import { DRYWALL_BASE, DRYWALL_SITE, DRYWALL_SERVICES, DRYWALL_THEMES, DRYWALL_REFERRAL_URL, drywallPath, type DrywallService, type DrywallTheme } from '../drywall-services';
+import { DRYWALL_BASE, DRYWALL_SITE, DRYWALL_SERVICES, DRYWALL_THEMES, DRYWALL_WHATSAPP, drywallPath, type DrywallService, type DrywallTheme } from '../drywall-services';
 
 const hubTitle = 'Drywall, gesso e sistemas de fechamento';
 const hubIntro = 'Consulte paredes e divisórias, forros, sancas, isolamento acústico e térmico, fechamentos externos e tratamento de juntas em Curitiba e Região Metropolitana.';
@@ -24,14 +24,14 @@ const heroArt = (service?: DrywallService): ArtKey => {
     default: return service?.theme || 'paredes';
   }
 };
-const label = 'Consultar drywall e gesso no site da Engeum';
+const label = 'Orçamento de drywall e gesso pelo WhatsApp';
 const panel = 'rounded-2xl border border-slate-200 bg-white p-5 sm:p-6';
 const linkFocus = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-600';
 
 function QuoteLink({ compact = false }: { compact?: boolean }) {
-  return <a data-external-contact="engeum" href={DRYWALL_REFERRAL_URL} target="_blank" rel="noopener noreferrer" aria-label={label}
+  return <a href={DRYWALL_WHATSAPP} target="_blank" rel="noopener noreferrer" aria-label={label}
     className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-amber-300 px-4 py-3 text-sm font-bold text-slate-950 hover:bg-amber-200 ${linkFocus}`}>
-    <ExternalLink size={19} aria-hidden="true" /> {compact ? 'Site da Engeum' : 'Consultar no site da Engeum'}
+    <MessageCircle size={19} aria-hidden="true" /> {compact ? 'Pedir orçamento' : 'Pedir orçamento pelo WhatsApp'}
   </a>;
 }
 
@@ -211,9 +211,9 @@ export function DrywallSection({ service }: { service?: DrywallService }) {
         <div className="flex flex-wrap items-center gap-3"><QuoteLink compact /><a href="#topo-drywall" className={`inline-flex min-h-12 items-center gap-2 rounded-xl border border-slate-600 px-3 py-2 font-semibold text-white ${linkFocus}`}><ChevronUp size={18} aria-hidden="true" /> Voltar ao topo</a></div>
       </div>
     </footer>
-    <a data-external-contact="engeum" href={DRYWALL_REFERRAL_URL} target="_blank" rel="noopener noreferrer" aria-label={label}
+    <a href={DRYWALL_WHATSAPP} target="_blank" rel="noopener noreferrer" aria-label={label}
       className={`fixed bottom-4 right-4 z-40 inline-flex min-h-12 max-w-[calc(100%-2rem)] items-center gap-2 rounded-full bg-green-800 px-4 py-3 text-sm font-bold text-white shadow-lg hover:bg-green-900 ${linkFocus}`}>
-      <ExternalLink size={20} aria-hidden="true" /> Site da Engeum
+      <MessageCircle size={20} aria-hidden="true" /> WhatsApp de drywall
     </a>
   </div>;
 }

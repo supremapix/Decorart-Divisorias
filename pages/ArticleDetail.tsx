@@ -27,7 +27,7 @@ export const ArticleDetail: React.FC = () => {
         description={article.resumo}
         canonical={currentCanonical}
         image={imageUrl}
-        imageDimensions={article.imagemAlt ? {width: 1200, height: isSanca ? 675 : 800, mimeType: isSanca ? 'image/webp' : 'image/png'} : undefined}
+        imageDimensions={article.imagemAlt ? {width: 1200, height: isSanca ? 675 : (article.imagem.endsWith('.svg') ? 900 : 800), mimeType: isSanca ? 'image/webp' : (article.imagem.endsWith('.svg') ? 'image/svg+xml' : 'image/png')} : undefined}
         type="article"
         jsonLd={{
           "@context": "https://schema.org",
@@ -53,6 +53,14 @@ export const ArticleDetail: React.FC = () => {
                 }
               }
             },
+            ...(article.faq ? [{
+              "@type": "FAQPage",
+              "mainEntity": article.faq.map(item => ({
+                "@type": "Question",
+                "name": item.pergunta,
+                "acceptedAnswer": { "@type": "Answer", "text": item.resposta }
+              }))
+            }] : []),
             {
               "@type": "BreadcrumbList",
               "itemListElement": [
@@ -112,7 +120,7 @@ export const ArticleDetail: React.FC = () => {
                 />}
               </div>
 
-              {article.imagemAlt && <p className="text-sm text-slate-600">Imagem ilustrativa gerada por IA.</p>}
+              {article.imagemAlt && <p className="text-sm text-slate-600">{article.imagem.endsWith('.svg') ? 'Imagem ilustrativa.' : 'Imagem ilustrativa gerada por IA.'}</p>}
               {isSanca && <><p className="text-lg font-semibold text-blue-950">{article.resumo}</p><SancaTimeline /></>}
               <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-6">
                 {article.conteudo.split('\n\n').map((block, idx) => {
@@ -149,6 +157,20 @@ export const ArticleDetail: React.FC = () => {
                 </a>
               </div>
             </div>
+
+            {article.faq && (
+              <section className="mt-12">
+                <h2 className="text-2xl font-black text-blue-950 mb-6">Perguntas frequentes</h2>
+                <div className="space-y-4">
+                  {article.faq.map((item, idx) => (
+                    <div key={idx} className="bg-slate-50 rounded-2xl border border-slate-200 p-6">
+                      <h3 className="font-bold text-slate-900 text-base md:text-lg mb-2">{item.pergunta}</h3>
+                      <p className="text-gray-600 text-sm md:text-base leading-relaxed">{item.resposta}</p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
 
             {(article.servicos || article.fontes) && <section className="space-y-6">
               {article.servicos && <div><h2 className="text-xl font-bold text-blue-950">Serviços relacionados</h2><ul className="mt-3 list-disc space-y-2 pl-6">{article.servicos.map(link => <li key={link.path}><Link className="underline text-blue-900" to={link.path}>{link.label}</Link></li>)}</ul></div>}

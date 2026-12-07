@@ -47,6 +47,7 @@ export interface Article {
   imagemAlt?: string;
   servicos?: {label: string; path: string}[];
   fontes?: {label: string; url: string}[];
+  faq?: FAQItem[];
   tempoLeitura: string;
   categoria: string;
 }

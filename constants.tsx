@@ -271,6 +271,152 @@ Informe se a empresa continuará funcionando durante o serviço e quais móveis 
 ### O que enviar para a Decorart?
 
 Prepare fotos do ambiente, medidas preliminares, bairro ou cidade, tipo de uso e quantidade de portas. Acrescente suas dúvidas sobre acabamento e prazo desejado. Use o formulário abaixo para preparar a mensagem e revise o pedido no WhatsApp. A cotação e a disponibilidade são confirmadas pela equipe após avaliar as informações; não há preço ou prazo universal para todos os projetos.`
+  },
+  {
+    slug: "divisoria-para-clinica-curitiba",
+    titulo: "Divisória para Clínica em Curitiba: Privacidade, Acústica e Higiene",
+    resumo: "Saiba como escolher divisórias para clínicas e consultórios em Curitiba: privacidade visual, isolamento acústico, higiene e montagem rápida sem interromper o atendimento.",
+    conteudo: `Montar um consultório ou uma clínica em Curitiba exige mais do que bons equipamentos e uma boa localização. O ambiente precisa proteger a conversa entre profissional e paciente, facilitar a limpeza e permitir mudanças de leiaute sem obra pesada. É aí que a divisória certa faz diferença: ela divide os ambientes, organiza o fluxo de pessoas e mantém a privacidade sem transformar a reforma em transtorno.
+
+A Decorart Divisórias fornece e instala divisórias modulares de Eucatex e drywall para clínicas, consultórios e salas comerciais em Curitiba e na Região Metropolitana. A escolha entre um sistema e outro depende do que o ambiente mais precisa: velocidade de montagem, isolamento acústico, possibilidade de remoção ou acabamento idêntico ao da alvenaria.
+
+### 1. Privacidade visual: o primeiro requisito do consultório
+
+Em um consultório, a privacidade começa no olhar. A divisória precisa fechar o campo visual entre recepção, corredores e salas de atendimento, para que o paciente se sinta à vontade desde a chegada. Os painéis modulares de Eucatex formam paredes completas, do piso ao teto, e podem receber portas no mesmo padrão dos painéis, mantendo o conjunto uniforme.
+
+Para salas de atendimento, o ideal é fechar o ambiente por completo. Já a recepção pode usar divisórias com visores, que organizam o espaço sem isolar a equipe. O projeto define essas alturas e posições antes da montagem, junto com a quantidade de portas.
+
+### 2. Isolamento acústico: a conversa não pode vazar
+
+Privacidade visual não basta: em consultórios e clínicas, a conversa precisa ficar dentro da sala. O drywall é o sistema indicado quando o isolamento acústico é prioridade, porque as paredes em gesso acartonado recebem isolamento termoacústico e têm acabamento idêntico ao da alvenaria, com pintura lisa.
+
+Em muitos projetos, a solução combina os dois sistemas: Eucatex nas áreas de circulação e recepção, onde a velocidade de montagem pesa mais, e drywall nas salas de atendimento, onde o silêncio é fundamental. A avaliação considera o conjunto e os caminhos do som, não apenas a placa — por isso o orçamento depende de uma visita técnica, que a Decorart realiza gratuitamente em Curitiba.
+
+### 3. Higiene e limpeza no dia a dia
+
+Clínicas e consultórios precisam de superfícies lisas e de fácil limpeza. As divisórias de Eucatex já vêm pré-acabadas de fábrica, com superfície lisa que aceita limpeza rotineira sem danificar o material. O drywall recebe pintura lisa, no mesmo padrão das paredes de alvenaria, e pode ser repintado quando necessário.
+
+Na hora de planejar, vale mapear as áreas de maior circulação e os pontos de contato frequente, como portas e maçanetas, e prever materiais e acabamentos adequados para cada uso. Ambientes de atendimento, recepção e circulação têm exigências diferentes — e o projeto deve tratar cada um deles.
+
+### 4. Montagem rápida sem parar o atendimento
+
+Uma das maiores vantagens da divisória modular de Eucatex é a velocidade: em média, um ambiente comercial de 100m² pode ter suas divisórias instaladas em apenas 2 a 3 dias úteis, sem a poeira das obras tradicionais. A montagem é limpa, com painéis e perfis de aço galvanizado, e o trabalho pode ser organizado em fases para não interromper o atendimento.
+
+Para clínicas em funcionamento, o planejamento define as fases da obra, a proteção das áreas em uso e os horários de montagem. Informe à equipe se o atendimento continuará durante o serviço, quais salas precisam ficar livres e quais móveis ou equipamentos ocupam a área. Assim a instalação acontece sem surpresas.
+
+### 5. Portas e visores de vidro: luz sem abrir mão da privacidade
+
+As divisórias de Eucatex possuem opção com portas completas, combinando com a cor dos painéis, e quadros com visores de vidro simples, duplo ou temperado. O visor permite a passagem de luz natural e a identificação de que a sala está ocupada, sem expor o atendimento.
+
+Na recepção e nas salas de reunião da clínica, o visor ajuda a equipe a organizar o fluxo sem precisar abrir a porta a todo momento. Nas salas de atendimento, a porta fechada com visor mantém a privacidade e ainda aproveita a luz do ambiente vizinho.
+
+### Como pedir o orçamento da divisória para sua clínica
+
+Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. Caso tenha a metragem ou a planta baixa, envie junto: a equipe devolve o orçamento em poucas horas. A visita técnica em Curitiba é gratuita e define medidas, materiais, quantidade de portas e prazos.
+
+Todas as instalações de divisórias da Decorart em Curitiba e na Região Metropolitana têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais. Informe o bairro ou a cidade, o tipo de uso do ambiente e a quantidade de portas para receber uma proposta completa.`,
+    data: "07/12/2026",
+    dataISO: "2026-12-07",
+    imagem: "/assets/img/blog/divisoria-para-clinica-curitiba.svg",
+    imagemAlt: "Imagem ilustrativa: consultório dividido com divisória de Eucatex e porta com visor de vidro em Curitiba",
+    servicos: [
+      { label: "Divisórias Comerciais", path: "/servicos/divisorias-comerciais" },
+      { label: "Divisórias para Escritório", path: "/servicos/divisorias-escritorio" },
+      { label: "Drywall Profissional", path: "/servicos/drywall-profissional" }
+    ],
+    faq: [
+    {
+      pergunta: "Qual divisória é melhor para consultório: Eucatex ou drywall?",
+      resposta: "Depende da prioridade do ambiente. O Eucatex é modular, monta rápido, já vem pré-acabado de fábrica e pode ser reaproveitado em caso de mudança. O drywall é fixo, tem acabamento idêntico ao da alvenaria e recebe isolamento termoacústico. Em muitos projetos os dois sistemas são combinados: Eucatex na recepção e na circulação, drywall nas salas de atendimento."
+    },
+    {
+      pergunta: "A instalação atrapalha o atendimento da clínica?",
+      resposta: "Não precisa atrapalhar. A divisória modular de Eucatex é instalada em poucos dias — em média 2 a 3 dias úteis para um ambiente de 100m² — sem a poeira das obras tradicionais, e o trabalho pode ser organizado em fases para o atendimento continuar."
+    },
+    {
+      pergunta: "Divisória para clínica precisa de porta com visor de vidro?",
+      resposta: "Não é obrigatório, mas ajuda muito: as portas podem combinar com a cor dos painéis e os visores de vidro simples, duplo ou temperado permitem a passagem de luz natural e a identificação de sala ocupada sem expor o atendimento."
+    },
+    {
+      pergunta: "Dá para instalar divisória em uma clínica alugada?",
+      resposta: "Sim. As divisórias modulares de Eucatex são fixadas de forma não destrutiva e podem ser 100% removidas ao término do contrato de locação, o que as torna ideais para imóveis alugados."
+    },
+    {
+      pergunta: "Qual é a garantia da instalação?",
+      resposta: "A Decorart oferece garantia de 5 anos em todas as instalações de divisórias em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
+    }
+    ],
+    tempoLeitura: "5 min de leitura",
+    categoria: "Divisórias Comerciais"
+  },
+  {
+    slug: "forro-pvc-ou-forro-modular-mineral",
+    titulo: "Forro de PVC ou Forro Modular Mineral: Qual Escolher em Curitiba?",
+    resumo: "Compare forro de PVC e forro modular mineral para lojas, escritórios e clínicas em Curitiba: acesso ao entreforro, acústica, umidade e quando cada um vale a pena.",
+    conteudo: `Quem vai reformar uma loja, um escritório ou uma clínica em Curitiba logo esbarra na escolha do forro. O forro de PVC e o forro modular mineral são os dois sistemas mais usados em ambientes comerciais, mas eles resolvem problemas diferentes. Entender essa diferença antes de fechar o orçamento evita retrabalho e garante um teto adequado ao uso do ambiente.
+
+A Decorart Divisórias instala forros como complemento aos projetos de divisórias e drywall em Curitiba e na Região Metropolitana. A escolha entre PVC e mineral depende de três fatores: umidade, acústica e acesso ao entreforro — o espaço entre o forro e a laje, onde passam fiação, dutos de ar-condicionado e tubulações.
+
+### 1. Forro de PVC: praticidade e resistência à umidade
+
+O forro de PVC é formado por réguas plásticas encaixadas, com superfície lisa e de fácil limpeza. Por ser um material plástico, ele não absorve umidade, o que o torna uma boa opção para banheiros, cozinhas, áreas de serviço e comércios em que a limpeza frequente faz parte da rotina.
+
+A instalação é rápida e o sistema aceita embutidos de iluminação. Como as réguas são leves e o acabamento já vem pronto, o ambiente volta a funcionar logo após a montagem. Para lojas e escritórios que precisam de um teto prático, com manutenção simples, o PVC costuma ser a escolha mais direta.
+
+### 2. Forro modular mineral: acústica e acesso ao entreforro
+
+O forro modular mineral é formado por placas apoiadas em uma estrutura metálica aparente. A principal vantagem dele é o acesso: qualquer placa pode ser retirada e recolocada, o que facilita a manutenção da fiação, do ar-condicionado e das luminárias sem quebrar nada.
+
+Além do acesso, a fibra mineral ajuda na absorção sonora, o que faz diferença em escritórios com muitas pessoas falando ao mesmo tempo, salas de reunião e clínicas. É o sistema mais usado em ambientes corporativos, justamente porque combina acústica com manutenção simples. A avaliação acústica considera o conjunto do ambiente, não apenas a placa — por isso a visita técnica define a melhor solução para cada caso.
+
+### 3. Quando escolher cada um
+
+- **Escolha o forro de PVC** quando o ambiente tem umidade frequente, precisa de limpeza simples e o acesso ao entreforro não é prioridade: banheiros, cozinhas, copas e áreas de serviço de comércios.
+- **Escolha o forro modular mineral** quando o ambiente precisa de acústica melhor e de acesso constante à infraestrutura do teto: escritórios, salas de reunião, recepções e clínicas.
+- **Considere o custo total, não só o da placa**: compare as mesmas medidas, a estrutura, os acabamentos e os serviços inclusos. Uma proposta que não detalha algum item pode deixar etapas para outro fornecedor.
+
+Em lojas e escritórios, os dois sistemas podem conviver: PVC nas áreas úmidas e mineral nas áreas de trabalho. O projeto define essa divisão antes da instalação.
+
+### 4. E o forro de drywall ou gesso?
+
+O forro de drywall ou gesso tem acabamento contínuo, idêntico ao de um teto de alvenaria, e permite sancas com iluminação em LED — uma opção quando o objetivo é um visual mais sofisticado. A diferença é o acesso: no drywall, qualquer intervenção no entreforro exige abrir o teto. Por isso, quando a prioridade é acessar a fiação ou o ar-condicionado com frequência, o forro modular mineral leva vantagem. Veja também o guia sobre forro modular ou drywall, que compara acesso e acabamento.
+
+### Como pedir o orçamento do forro
+
+Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. Envie as medidas do ambiente, fotos do teto atual e o tipo de uso: a equipe devolve o orçamento em poucas horas. A visita técnica em Curitiba é gratuita e define o sistema ideal, as medidas e os prazos. Todas as instalações da Decorart em Curitiba e na Região Metropolitana têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+    data: "07/12/2026",
+    dataISO: "2026-12-07",
+    imagem: "/assets/img/blog/forro-pvc-ou-forro-modular-mineral.svg",
+    imagemAlt: "Imagem ilustrativa: forro de PVC e forro modular mineral instalados em loja em Curitiba",
+    servicos: [
+      { label: "Forro Modular PVC", path: "/servicos/forro-modular-pvc" },
+      { label: "Drywall Profissional", path: "/servicos/drywall-profissional" },
+      { label: "Sanca de Gesso", path: "/servicos/sanca-de-gesso" }
+    ],
+    faq: [
+    {
+      pergunta: "Forro de PVC pode ser instalado em banheiro e cozinha?",
+      resposta: "Sim. O PVC não absorve umidade e tem superfície lisa de fácil limpeza, o que o torna adequado para banheiros, cozinhas, copas e áreas de serviço."
+    },
+    {
+      pergunta: "O forro modular mineral ajuda na acústica?",
+      resposta: "Sim. A fibra mineral ajuda na absorção sonora, o que faz diferença em escritórios, salas de reunião e clínicas. A avaliação acústica considera o conjunto do ambiente, não apenas a placa."
+    },
+    {
+      pergunta: "Dá para trocar uma placa do forro modular sem quebrar nada?",
+      resposta: "Sim. As placas do forro modular mineral são apoiadas na estrutura e podem ser retiradas e recolocadas, o que facilita a manutenção da fiação, do ar-condicionado e das luminárias."
+    },
+    {
+      pergunta: "Qual forro instala mais rápido: PVC ou modular mineral?",
+      resposta: "Os dois são sistemas a seco, de montagem rápida. O tempo depende da metragem, das condições do teto e dos acabamentos — a visita técnica define o prazo para cada projeto."
+    },
+    {
+      pergunta: "A Decorart instala forro em loja em funcionamento?",
+      resposta: "Sim. O trabalho pode ser organizado em fases para não interromper o atendimento, como no planejamento de divisórias em lojas que continuam funcionando. Informe os horários de funcionamento e as áreas que precisam ficar livres."
+    }
+    ],
+    tempoLeitura: "5 min de leitura",
+    categoria: "Forros"
   }
 ];
 

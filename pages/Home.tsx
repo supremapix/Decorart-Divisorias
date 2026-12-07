@@ -78,6 +78,14 @@ export const Home: React.FC = () => {
               "name": "Divisórias em Curitiba | Decorart Divisórias",
               "isPartOf": { "@id": `${BUSINESS_INFO.domain}/#website` },
               "about": { "@id": `${BUSINESS_INFO.domain}/#organization` }
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": FAQ_ITEMS.map(item => ({
+                "@type": "Question",
+                "name": item.pergunta,
+                "acceptedAnswer": { "@type": "Answer", "text": item.resposta }
+              }))
             }
           ]
         }}

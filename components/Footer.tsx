@@ -128,7 +128,10 @@ export const Footer: React.FC = () => {
           <div className="text-xs text-slate-400 flex flex-col md:flex-row items-center justify-center gap-2">
             <span>© {new Date().getFullYear()} Decorart Divisórias.</span>
             <span className="flex items-center">
-              Desenvolvido <Heart size={16} className="mx-1.5 text-rose-500 fill-rose-500 animate-pulse" /> por 
+              Desenvolvido <Heart size={16} className="mx-1.5 text-rose-500 fill-rose-500 animate-pulse" /> por
+              <a href="https://www.supremasite.com.br" target="_blank" rel="noopener noreferrer" className="ml-1.5 inline-flex items-center">
+                <img src="https://img.supremamidia.com/suprema-img.png" alt="Suprema Sites Express" className="h-5 w-auto" />
+              </a>
               <a href="https://supremamidia.com.br" target="_blank" rel="noopener noreferrer" className="ml-1.5 font-black text-gold hover:underline uppercase tracking-tight">Suprema Mídia</a>
             </span>
           </div>

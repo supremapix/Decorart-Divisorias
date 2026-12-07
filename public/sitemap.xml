@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- URLs Principais -->
-  <url><loc>https://www.decorartdivisorias.com.br/</loc><priority>1.0</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://www.decorartdivisorias.com.br/</loc><lastmod>2026-12-07</lastmod><priority>1.0</priority><changefreq>weekly</changefreq></url>
   <url><loc>https://www.decorartdivisorias.com.br/divisorias-curitiba</loc><priority>0.95</priority><changefreq>weekly</changefreq></url>
   <url><loc>https://www.decorartdivisorias.com.br/divisorias-eucatex-curitiba</loc><priority>0.95</priority><changefreq>weekly</changefreq></url>
   <url><loc>https://www.decorartdivisorias.com.br/divisorias-escritorio-curitiba</loc><priority>0.95</priority><changefreq>weekly</changefreq></url>
@@ -16,7 +16,7 @@
   <url><loc>https://www.decorartdivisorias.com.br/servicos/drywall-profissional</loc><priority>0.80</priority><changefreq>monthly</changefreq></url>
 
   <!-- Artigos e Guias -->
-  <url><loc>https://www.decorartdivisorias.com.br/artigos</loc><priority>0.85</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://www.decorartdivisorias.com.br/artigos</loc><lastmod>2026-12-07</lastmod><priority>0.85</priority><changefreq>weekly</changefreq></url>
   <!-- Bairros Curitiba -->
   <url><loc>https://www.decorartdivisorias.com.br/bairros</loc><priority>0.80</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://www.decorartdivisorias.com.br/local/batel</loc><priority>0.75</priority><changefreq>monthly</changefreq></url>
@@ -55,5 +55,7 @@
   <url><loc>https://www.decorartdivisorias.com.br/artigos/divisoria-eucatex-ou-drywall</loc></url>
   <url><loc>https://www.decorartdivisorias.com.br/artigos/quanto-custa-instalar-divisorias-curitiba</loc></url>
   <url><loc>https://www.decorartdivisorias.com.br/artigos/historia-do-gesso-e-das-sancas</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://www.decorartdivisorias.com.br/artigos/divisoria-para-clinica-curitiba</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://www.decorartdivisorias.com.br/artigos/forro-pvc-ou-forro-modular-mineral</loc><lastmod>2026-12-07</lastmod></url>
 </urlset>
 

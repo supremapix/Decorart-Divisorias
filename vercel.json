@@ -101,6 +101,14 @@
       "destination": "/_artigos/historia-do-gesso-e-das-sancas.html"
     },
     {
+      "source": "/artigos/divisoria-para-clinica-curitiba",
+      "destination": "/_artigos/divisoria-para-clinica-curitiba.html"
+    },
+    {
+      "source": "/artigos/forro-pvc-ou-forro-modular-mineral",
+      "destination": "/_artigos/forro-pvc-ou-forro-modular-mineral.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

@@ -417,6 +417,156 @@ Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou te
     ],
     tempoLeitura: "5 min de leitura",
     categoria: "Forros"
+  },
+  {
+    slug: "sanca-de-gesso-com-led-curitiba",
+    titulo: "Sanca de Gesso com LED em Curitiba: Aberta, Fechada ou Rasgo de Luz?",
+    resumo: "Entenda a diferença entre sanca aberta, fechada e rasgo de luz em LED para escritórios, recepções e lojas em Curitiba, e como escolher o modelo certo para o seu teto.",
+    conteudo: `A sanca de gesso é o acabamento que transforma o teto de uma sala comercial, de um escritório ou de uma recepção em Curitiba. Combinada com iluminação em LED, ela cria luz indireta, valoriza o ambiente e esconde a transição entre parede e forro. Mas nem toda sanca serve para todo ambiente: aberta, fechada ou rasgo de luz, cada modelo resolve um problema diferente.
+
+A Decorart Divisórias desenvolve sancas abertas, fechadas e rasgos de luz em LED que harmonizam com projetos de divisórias e drywall corporativos e residenciais em Curitiba e na Região Metropolitana. Este guia explica como escolher o modelo certo antes de fechar o orçamento.
+
+### 1. Sanca aberta: luz indireta para o teto
+
+Na sanca aberta, o vão fica voltado para cima e a fita de LED reflete a luz no teto. O resultado é uma iluminação suave e uniforme, sem pontos de luz aparentes, ideal para salas de reunião, recepções e salas de estar corporativas. É o modelo mais usado quando o objetivo é conforto visual e um visual sofisticado.
+
+Para funcionar bem, a sanca aberta precisa de espaço entre o forro e o teto para a luz se espalhar. Em ambientes com pé-direito baixo, a avaliação técnica define se o modelo cabe ou se uma alternativa aparente resolve melhor.
+
+### 2. Sanca fechada: acabamento limpo e contínuo
+
+A sanca fechada é o acabamento liso no encontro entre parede e teto, sem vão para iluminação. Ela organiza visualmente o ambiente, esconde imperfeições do encontro e combina com forro de drywall ou gesso de acabamento contínuo, idêntico ao de um teto de alvenaria.
+
+É a escolha certa quando a iluminação já está resolvida por luminárias embutidas ou pendentes e o que se busca é um teto limpo, fácil de manter e de repintar.
+
+### 3. Rasgo de luz em LED: desenho e destaque
+
+O rasgo de luz é um recorte no forro por onde a iluminação em LED aparece em linha. Ele marca caminhos, destaca uma parede ou delimita áreas dentro de um ambiente integrado — por exemplo, separando visualmente a recepção da área de trabalho sem nenhuma divisória.
+
+Em lojas e recepções no Centro, no Batel ou no Água Verde, o rasgo de luz ajuda a orientar o olhar do cliente. Combine com luz direcionada quando a intenção for realçar produtos, materiais ou sinalização, porque a luz indireta, sozinha, não substitui a iluminação geral de trabalho e leitura.
+
+### 4. Sanca substitui a iluminação principal?
+
+Em geral, não. A luz rebatida da sanca funciona muito bem para ambientação, mas mesas de trabalho, leitura e exposição de produtos pedem luz direta e bem distribuída. O projeto ideal combina as duas: sanca para o conforto e luminárias para a tarefa.
+
+Antes de fechar o forro, defina três pontos: a função da luz (ambientar, destacar ou complementar), um teste de canto com a fita acesa para conferir se os pontos de LED aparecem, e o local da fonte de alimentação e dos pontos de inspeção, para a manutenção não exigir abertura do teto.
+
+### 5. Sanca com divisórias e drywall: projeto integrado
+
+Quando a sanca faz parte de um projeto com divisórias de Eucatex ou paredes de drywall, o desenho do teto acompanha o leiaute das salas: cada ambiente ganha seu acabamento e sua iluminação, e os rasgos podem marcar as divisões. Planejar teto e divisórias juntos evita retrabalho e garante harmonia entre os acabamentos.
+
+Lembre que o forro de drywall ou gesso tem acesso limitado ao entreforro: qualquer intervenção na fiação ou no ar-condicionado exige abrir o teto. Quando o acesso frequente à infraestrutura é prioridade, o forro modular mineral pode ser mais indicado — compare no guia de forro de PVC ou modular mineral.
+
+### Como pedir o orçamento da sanca de gesso
+
+Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. Envie as medidas do ambiente, fotos do teto atual e o modelo desejado (aberta, fechada ou rasgo de luz): a equipe devolve o orçamento em poucas horas. A visita técnica em Curitiba é gratuita e define o desenho, as medidas e os prazos. Todas as instalações da Decorart em Curitiba e na Região Metropolitana têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+    data: "08/12/2026",
+    dataISO: "2026-12-08",
+    imagem: "/assets/img/blog/sanca-de-gesso-com-led-curitiba.svg",
+    imagemAlt: "Foto ilustrativa: sala de reunião em Curitiba com sanca de gesso e iluminação indireta em LED no teto",
+    servicos: [
+      { label: "Sanca de Gesso", path: "/servicos/sanca-de-gesso" },
+      { label: "Drywall Profissional", path: "/servicos/drywall-profissional" },
+      { label: "Forro Modular PVC", path: "/servicos/forro-modular-pvc" }
+    ],
+    faq: [
+    {
+      pergunta: "Qual a diferença entre sanca aberta e sanca fechada?",
+      resposta: "Na sanca aberta, o vão voltado para cima recebe a fita de LED e reflete a luz no teto, criando iluminação indireta e suave. A sanca fechada é o acabamento liso no encontro entre parede e teto, sem vão para iluminação, indicada quando a luz já está resolvida por luminárias."
+    },
+    {
+      pergunta: "O que é rasgo de luz em LED?",
+      resposta: "É um recorte no forro de gesso ou drywall por onde a iluminação em LED aparece em linha. Ele marca caminhos, destaca paredes e delimita áreas em ambientes integrados, como recepção e área de trabalho."
+    },
+    {
+      pergunta: "Sanca com LED substitui a iluminação principal do escritório?",
+      resposta: "Em geral, não. A luz indireta da sanca é para ambientação e conforto visual. Mesas de trabalho, leitura e exposição de produtos pedem luz direta complementar, bem distribuída."
+    },
+    {
+      pergunta: "Dá para fazer sanca de gesso em ambiente com pé-direito baixo?",
+      resposta: "Depende da altura disponível e do modelo. A visita técnica gratuita em Curitiba avalia o pé-direito e define se a sanca aberta cabe ou se uma alternativa aparente resolve melhor."
+    },
+    {
+      pergunta: "Qual é a garantia da instalação?",
+      resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
+    }
+    ],
+    tempoLeitura: "5 min de leitura",
+    categoria: "Sancas e Gesso"
+  },
+  {
+    slug: "divisoria-eucatex-com-porta-e-visor",
+    titulo: "Divisória de Eucatex com Porta e Visor de Vidro em Curitiba",
+    resumo: "Veja como a divisória de Eucatex com porta e visor de vidro simples, duplo ou temperado leva luz natural e privacidade para escritórios e salas comerciais em Curitiba.",
+    conteudo: `Quem divide um escritório ou uma sala comercial em Curitiba logo percebe que a porta faz parte do projeto — não é um detalhe. A divisória de Eucatex com porta e visor de vidro resolve três coisas ao mesmo tempo: privacidade para atender e reunir, luz natural circulando entre os ambientes e identificação rápida de sala ocupada, sem abrir a porta a todo momento.
+
+A Decorart Divisórias fornece e instala divisórias modulares de Eucatex (Eucplac/Naval), com painéis de 35mm e perfis de aço galvanizado, para escritórios, salas comerciais, clínicas e empresas em Curitiba e na Região Metropolitana. As portas completas combinam com a cor dos painéis e os quadros com visores de vidro podem ser simples, duplos ou temperados.
+
+### 1. Por que o visor de vidro faz diferença
+
+Ambientes internos, longe das janelas, tendem a ficar escuros quando fechados por divisórias completas. O visor de vidro permite a passagem da iluminação natural entre a sala e a circulação, reduzindo a sensação de confinamento e o uso de luz artificial durante o dia.
+
+Além da luz, o visor ajuda na rotina: dá para ver se a sala de reunião está ocupada, se o atendimento terminou ou se a equipe está disponível, sem interromper ninguém. Em recepções e salas de gerência, esse controle visual organiza o fluxo do escritório.
+
+### 2. Vidro simples, duplo ou temperado: qual escolher
+
+- **Visor simples:** atende ambientes internos de circulação tranquila, onde a função principal é a passagem de luz e a identificação visual.
+- **Visor duplo:** dois vidros no mesmo quadro, indicados quando se busca um pouco mais de isolamento acústico entre a sala e o corredor.
+- **Vidro temperado:** a opção de segurança para áreas de maior circulação e uso intenso, como recepções, clínicas e comércios com fluxo de público.
+
+A escolha depende do uso de cada sala. Em um mesmo projeto é comum combinar: visor temperado na recepção, duplo nas salas de reunião e porta fechada, sem visor, onde a privacidade visual é total, como em consultórios.
+
+### 3. Porta combinando com os painéis
+
+As portas das divisórias de Eucatex são completas e combinam com a cor dos painéis, mantendo o conjunto uniforme. Isso importa em escritórios que recebem clientes: a divisória deixa de parecer uma adaptação e passa a fazer parte do desenho do ambiente, com acabamentos amadeirados, neutros ou com módulos de vidro.
+
+Na hora de planejar, defina a quantidade de portas, o sentido de abertura de cada uma e a posição dos visores em relação às mesas e à circulação. Uma porta que abre sobre a mesa ou bloqueia o corredor vira problema diário — o projeto define isso antes da montagem.
+
+### 4. Montagem rápida e imóvel alugado
+
+A divisória modular de Eucatex é instalada sem a poeira das obras tradicionais: em média, um ambiente comercial de 100m² pode ter suas divisórias instaladas em apenas 2 a 3 dias úteis. Os painéis já vêm pré-acabados de fábrica, com superfície lisa de fácil limpeza.
+
+Para imóveis alugados, o sistema é ideal: a fixação é não destrutiva e as divisórias podem ser 100% removidas ao término do contrato de locação, com reaproveitamento total em caso de mudança de leiaute ou de endereço.
+
+### 5. E quando a prioridade é silêncio?
+
+O visor ajuda na luz, mas a privacidade acústica tem limite em qualquer sistema modular. Quando o isolamento acústico é a prioridade — salas de atendimento, consultórios e reuniões sigilosas —, o drywall com isolamento termoacústico pode ser o complemento certo, ou a solução principal. Em muitos projetos os dois sistemas convivem: Eucatex com porta e visor na circulação e nas salas de equipe, drywall nas salas que exigem silêncio.
+
+### Como pedir o orçamento
+
+Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. Caso tenha a metragem ou a planta baixa, envie junto, informando a quantidade de portas e visores desejada: a equipe devolve o orçamento em poucas horas. A visita técnica em Curitiba é gratuita e define medidas, materiais e prazos. Todas as instalações de divisórias da Decorart em Curitiba e na Região Metropolitana têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+    data: "08/12/2026",
+    dataISO: "2026-12-08",
+    imagem: "/assets/img/blog/divisoria-eucatex-com-porta-e-visor.svg",
+    imagemAlt: "Foto ilustrativa: escritório em Curitiba dividido com divisórias de Eucatex amadeiradas e visor de vidro",
+    servicos: [
+      { label: "Divisórias em Eucatex", path: "/servicos/divisorias-eucatex" },
+      { label: "Divisórias para Escritório", path: "/servicos/divisorias-escritorio" },
+      { label: "Divisórias Comerciais", path: "/servicos/divisorias-comerciais" }
+    ],
+    faq: [
+    {
+      pergunta: "A divisória de Eucatex tem opção com porta e visor de vidro?",
+      resposta: "Sim. As portas são completas e combinam com a cor dos painéis, e os quadros com visores de vidro podem ser simples, duplos ou temperados, para passagem de iluminação natural e identificação de sala ocupada."
+    },
+    {
+      pergunta: "Qual visor escolher: simples, duplo ou temperado?",
+      resposta: "O simples atende ambientes internos tranquilos; o duplo ajuda um pouco mais no isolamento acústico; o temperado é a opção de segurança para áreas de maior circulação, como recepções e clínicas."
+    },
+    {
+      pergunta: "Quanto tempo leva para instalar divisórias com porta em um escritório?",
+      resposta: "Em média, um ambiente comercial de 100m² pode ter suas divisórias modulares de Eucatex instaladas em apenas 2 a 3 dias úteis, sem a poeira das obras tradicionais."
+    },
+    {
+      pergunta: "Dá para instalar divisória Eucatex em imóvel alugado?",
+      resposta: "Sim. A fixação é não destrutiva e as divisórias podem ser 100% removidas ao término do contrato de locação, com reaproveitamento em caso de mudança de leiaute."
+    },
+    {
+      pergunta: "Qual é a garantia da instalação?",
+      resposta: "A Decorart oferece garantia de 5 anos em todas as instalações de divisórias em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
+    }
+    ],
+    tempoLeitura: "5 min de leitura",
+    categoria: "Divisórias em Eucatex"
   }
 ];
 

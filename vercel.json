@@ -109,9 +109,16 @@
       "destination": "/_artigos/forro-pvc-ou-forro-modular-mineral.html"
     },
     {
+      "source": "/artigos/sanca-de-gesso-com-led-curitiba",
+      "destination": "/_artigos/sanca-de-gesso-com-led-curitiba.html"
+    },
+    {
+      "source": "/artigos/divisoria-eucatex-com-porta-e-visor",
+      "destination": "/_artigos/divisoria-eucatex-com-porta-e-visor.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
   ]
 }
-

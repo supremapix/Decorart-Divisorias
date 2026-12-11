@@ -124,6 +124,14 @@
       "destination": "/_artigos/divisoria-eucatex-com-porta-e-visor.html"
     },
     {
+      "source": "/artigos/divisoria-para-industria-e-galpao-curitiba",
+      "destination": "/_artigos/divisoria-para-industria-e-galpao-curitiba.html"
+    },
+    {
+      "source": "/artigos/divisoria-para-escritorio-alugado-curitiba",
+      "destination": "/_artigos/divisoria-para-escritorio-alugado-curitiba.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Service, FAQItem, Project, Article } from './types';
 import { Box, Zap, DollarSign, Truck, CheckCircle, Building2 } from 'lucide-react';
@@ -567,6 +566,148 @@ Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou te
     ],
     tempoLeitura: "5 min de leitura",
     categoria: "Divisórias em Eucatex"
+  },
+  {
+    slug: "divisoria-para-industria-e-galpao-curitiba",
+    titulo: "Divisória para Indústria e Galpão em Curitiba: Área Administrativa sem Obra Pesada",
+    resumo: "Veja como criar salas administrativas, de reunião e recepção dentro do galpão industrial em Curitiba com divisórias modulares, visor de vidro e forro, sem parar a produção.",
+    conteudo: `Quem precisa criar uma área administrativa dentro de um galpão industrial em Curitiba — no CIC, em Araucária, em São José dos Pinhais ou em Pinhais — enfrenta um problema conhecido: o pavilhão é alto, aberto e pensado para produção e estoque, mas o escritório precisa de salas fechadas, silenciosas e apresentáveis para receber clientes, fornecedores e a própria equipe. A divisória modular resolve isso sem transformar o galpão em canteiro de obra.
+
+A Decorart Divisórias fornece e instala divisórias comerciais para galpões e indústrias em Curitiba e na Região Metropolitana, com painéis modulares de Eucatex (Eucplac/Naval) de 35mm e perfis de aço galvanizado estrutural. Este guia mostra como planejar a área administrativa dentro do pavilhão e o que conferir antes de fechar o orçamento.
+
+### 1. O que costuma entrar na área administrativa do galpão
+
+- **Salas de trabalho:** administrativo, financeiro, compras, RH e gerência, com portas completas combinando com a cor dos painéis.
+- **Sala de reunião:** para atender clientes e fornecedores sem atravessar a área de produção.
+- **Recepção e controle de acesso:** um ponto de entrada definido separa quem chega de fora da operação interna.
+- **Forro modular:** sobre as salas, o forro em PVC ou fibra mineral fecha o ambiente, ajuda no conforto e facilita a passagem de fiações e dutos de ar-condicionado.
+
+Definir essa lista antes do orçamento evita o erro mais comum: pedir só a metragem da divisória e esquecer portas, visores e forro, que mudam o projeto e o uso diário das salas.
+
+### 2. Por que a divisória modular funciona bem em pavilhão industrial
+
+A montagem é rápida e limpa, sem a poeira e o entulho de uma parede de alvenaria — ponto decisivo para quem não pode parar a produção. Em média, um ambiente comercial de 100m² pode ter suas divisórias modulares de Eucatex instaladas em apenas 2 a 3 dias úteis. Os painéis já vêm pré-acabados de fábrica, com superfície lisa de fácil limpeza, adequada ao uso intenso de um ambiente industrial.
+
+Outro ponto é a flexibilidade: se a empresa crescer, mudar o leiaute ou trocar de galpão, as divisórias podem ser desmontadas e reaproveitadas. Para galpões alugados, a fixação não destrutiva permite remover tudo ao término do contrato de locação.
+
+### 3. Visor de vidro, luz e supervisão
+
+Em áreas administrativas dentro do galpão, o visor de vidro cumpre duas funções: leva luz natural para salas internas e permite ver a movimentação da operação sem abrir a porta. Os quadros com visores podem ser simples, duplos ou temperados — o temperado é a opção de segurança para áreas de maior circulação. Em salas que exigem privacidade visual total, como RH e gerência, a porta fechada sem visor é a escolha certa. Combinar os dois no mesmo projeto é comum e recomendado.
+
+### 4. E o barulho da produção?
+
+A divisória modular ajuda a organizar e separar, mas tem limite acústico. Quando o silêncio dentro das salas é prioridade — reuniões, atendimento telefônico, trabalho concentrado ao lado de máquinas —, o drywall com isolamento termoacústico em lã mineral pode ser o complemento ou a solução principal, com acabamento liso idêntico ao de uma parede de alvenaria. Em muitos projetos os dois sistemas convivem: Eucatex na maior parte da área administrativa e drywall acústico nas salas críticas. A visita técnica avalia o ruído real do pavilhão e indica o conjunto adequado, sem promessa genérica.
+
+### 5. Forro sobre as salas: acesso à infraestrutura
+
+Galpão tem muita infraestrutura aparente: fiação, dutos, tubulações. O forro modular em PVC ou fibra mineral fecha o teto das salas e, por ser removível nos sistemas projetados para isso, mantém o acesso ao entreforro para manutenção. Informe no orçamento onde passam dutos e equipamentos e com que frequência eles são acessados — isso define o tipo de forro e os recortes necessários.
+
+### Como pedir o orçamento para o seu galpão
+
+Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. Envie as medidas da área, fotos do pavilhão e a lista de salas desejada, informando portas, visores e se o forro entra no projeto: a equipe devolve o orçamento em poucas horas. A visita técnica em Curitiba é gratuita e define medidas, materiais e prazos. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+    data: "11/12/2026",
+    dataISO: "2026-12-11",
+    imagem: "/assets/img/blog/divisoria-para-industria-e-galpao-curitiba.svg",
+    imagemAlt: "Foto ilustrativa: área administrativa com divisórias modulares dentro de pavilhão industrial no CIC, em Curitiba",
+    servicos: [
+      { label: "Divisórias Comerciais", path: "/servicos/divisorias-comerciais" },
+      { label: "Divisórias em Eucatex", path: "/servicos/divisorias-eucatex" },
+      { label: "Forro Modular PVC", path: "/servicos/forro-modular-pvc" }
+    ],
+    faq: [
+    {
+      pergunta: "Dá para criar escritório dentro de um galpão industrial com divisórias?",
+      resposta: "Sim. As divisórias comerciais modulares de Eucatex criam salas administrativas, de reunião e recepção dentro do pavilhão, com montagem rápida e limpa, sem parar a produção e sem obra de alvenaria."
+    },
+    {
+      pergunta: "Quanto tempo leva para instalar divisórias em um galpão?",
+      resposta: "Em média, um ambiente comercial de 100m² pode ter suas divisórias modulares de Eucatex instaladas em apenas 2 a 3 dias úteis. A visita técnica define o prazo exato de cada projeto."
+    },
+    {
+      pergunta: "A divisória ajuda contra o barulho da produção?",
+      resposta: "Ela separa e organiza os ambientes, mas tem limite acústico. Para salas que exigem silêncio, o drywall com isolamento termoacústico em lã mineral pode complementar ou substituir a divisória modular naqueles ambientes."
+    },
+    {
+      pergunta: "Precisa de forro sobre as salas do galpão?",
+      resposta: "O forro modular em PVC ou fibra mineral fecha o teto das salas, ajuda no conforto e facilita a passagem e o acesso a fiações e dutos de ar-condicionado. A necessidade é definida na visita técnica."
+    },
+    {
+      pergunta: "A Decorart atende indústrias fora de Curitiba?",
+      resposta: "Sim. O atendimento cobre Curitiba e a Região Metropolitana: São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande, com garantia de 5 anos nas instalações."
+    }
+    ],
+    tempoLeitura: "5 min de leitura",
+    categoria: "Divisórias Comerciais"
+  },
+  {
+    slug: "divisoria-para-escritorio-alugado-curitiba",
+    titulo: "Divisória para Escritório Alugado em Curitiba: Divida sem Perder o Depósito",
+    resumo: "Divisória modular de Eucatex para sala comercial e escritório alugado em Curitiba: fixação não destrutiva, remoção ao fim do contrato, reaproveitamento e montagem limpa.",
+    conteudo: `Alugou uma sala comercial ou um andar de escritório em Curitiba e precisa dividir o espaço em salas de reunião, atendimento e estações de trabalho — sem obra pesada e sem perder o depósito no fim do contrato? Esse é exatamente o cenário em que a divisória modular de Eucatex mais se destaca: ela organiza o imóvel alugado hoje e pode ser removida e reaproveitada amanhã.
+
+A Decorart Divisórias instala divisórias para escritórios e salas comerciais alugadas em Curitiba e na Região Metropolitana, com painéis modulares de 35mm e perfis de aço galvanizado. Este guia explica o que conferir no contrato, no projeto e na instalação para dividir sem dor de cabeça.
+
+### 1. Por que a divisória modular é a escolha do imóvel alugado
+
+- **Fixação não destrutiva:** os sistemas modulares de Eucatex são perfeitos para imóveis alugados porque podem ser 100% removidos ao término do contrato de locação, devolvendo a sala ao estado original.
+- **Reaproveitamento total:** em caso de mudança de endereço ou de leiaute, painéis, portas e perfis são desmontados e remontados no novo espaço.
+- **Montagem rápida e limpa:** em média, um ambiente comercial de 100m² pode ter suas divisórias instaladas em apenas 2 a 3 dias úteis, sem a poeira das obras tradicionais — importante em prédios comerciais com regras de horário e de ruído.
+- **Acabamento de fábrica:** os painéis já vêm pré-acabados, com acabamentos amadeirados, neutros ou com módulos de vidro, e as portas combinam com a cor dos painéis.
+
+### 2. Antes de instalar: contrato e condomínio
+
+Mesmo com fixação não destrutiva, vale confirmar três pontos antes da montagem: se o contrato de locação pede comunicação ou autorização para benfeitorias removíveis, quais são os horários permitidos para entrega de material e instalação no prédio, e onde ficam os pontos que não podem ser bloqueados, como saídas, quadros elétricos e detectores. Levar essas informações para a visita técnica evita retrabalho e conflito com a administração do edifício.
+
+### 3. Como desenhar as salas sem escurecer o escritório
+
+O erro clássico em sala alugada é fechar ambientes internos longe das janelas e perder a luz natural. A solução está nos módulos de vidro e nos visores: quadros com visores de vidro simples, duplos ou temperados permitem a passagem da iluminação entre a sala e a circulação e ajudam a identificar sala ocupada sem interromper ninguém. Reserve a privacidade visual total — porta fechada, sem visor — para consultórios e salas de atendimento sigiloso, e use visor nas salas de reunião e de gerência.
+
+Planeje também o sentido de abertura de cada porta em relação às mesas e à circulação: uma porta que abre sobre a estação de trabalho vira problema diário.
+
+### 4. E quando a empresa crescer dentro do mesmo imóvel?
+
+Como o sistema é modular, novas salas podem ser acrescentadas e divisórias existentes podem ser reposicionadas quando a equipe cresce ou o leiaute muda — sem demolir nada. Se a prioridade passar a ser isolamento acústico maior em alguma sala específica, o drywall com lã mineral pode complementar o projeto naquele ambiente, mantendo o restante em Eucatex.
+
+### 5. O que enviar para receber o orçamento
+
+Metragem ou planta baixa da sala, fotos do espaço atual, quantidade de salas e portas desejada e a informação de que o imóvel é alugado. Com isso, a equipe devolve o orçamento em poucas horas, já considerando a solução removível e reaproveitável.
+
+### Como pedir o orçamento
+
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A visita técnica em Curitiba é gratuita e define medidas, materiais e prazos, inclusive as regras do prédio comercial. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais. A Decorart fica na Av. Doutor Gastão Vidigal, 2950, no Capão Raso, em Curitiba/PR.`,
+    data: "11/12/2026",
+    dataISO: "2026-12-11",
+    imagem: "/assets/img/blog/divisoria-para-escritorio-alugado-curitiba.svg",
+    imagemAlt: "Foto ilustrativa: escritório em Curitiba dividido com divisórias modulares claras e sala de reunião",
+    servicos: [
+      { label: "Divisórias para Escritório", path: "/servicos/divisorias-escritorio" },
+      { label: "Divisórias em Eucatex", path: "/servicos/divisorias-eucatex" },
+      { label: "Divisórias Comerciais", path: "/servicos/divisorias-comerciais" }
+    ],
+    faq: [
+    {
+      pergunta: "Posso instalar divisórias em escritório alugado?",
+      resposta: "Sim. Os sistemas modulares de Eucatex são fixados de forma não destrutiva e podem ser 100% removidos ao término do contrato de locação, devolvendo a sala ao estado original."
+    },
+    {
+      pergunta: "Dá para reaproveitar as divisórias se eu mudar de endereço?",
+      resposta: "Sim. Painéis, portas e perfis são desmontados e remontados no novo espaço, com reaproveitamento total em caso de mudança de leiaute ou de endereço."
+    },
+    {
+      pergunta: "Quanto tempo leva a instalação em uma sala comercial alugada?",
+      resposta: "Em média, um ambiente comercial de 100m² pode ter suas divisórias modulares instaladas em apenas 2 a 3 dias úteis, sem a poeira das obras tradicionais."
+    },
+    {
+      pergunta: "Como não escurecer as salas internas do escritório?",
+      resposta: "Com módulos de vidro e visores simples, duplos ou temperados, que permitem a passagem da iluminação natural entre a sala e a circulação. A privacidade visual total fica para as salas que realmente precisam dela."
+    },
+    {
+      pergunta: "Qual é a garantia da instalação?",
+      resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
+    }
+    ],
+    tempoLeitura: "5 min de leitura",
+    categoria: "Divisórias para Escritórios"
   }
 ];
 

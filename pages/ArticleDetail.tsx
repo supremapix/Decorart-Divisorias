@@ -19,6 +19,9 @@ export const ArticleDetail: React.FC = () => {
   const currentCanonical = `${canonicalOrigin}/artigos/${article.slug}`;
   const isSanca = article.slug === 'historia-do-gesso-e-das-sancas';
   const imageUrl = new URL(article.imagem, canonicalOrigin).href;
+  const ogImageUrl = article.imagem.endsWith('.svg')
+    ? new URL(article.imagem.replace(/\.svg$/, '-og.jpg'), canonicalOrigin).href
+    : imageUrl;
 
   return (
     <div className="bg-white min-h-screen">
@@ -26,8 +29,8 @@ export const ArticleDetail: React.FC = () => {
         title={`${article.titulo} | Decorart Divisórias Curitiba`}
         description={article.resumo}
         canonical={currentCanonical}
-        image={imageUrl}
-        imageDimensions={article.imagemAlt ? {width: 1200, height: isSanca ? 675 : (article.imagem.endsWith('.svg') ? 900 : 800), mimeType: isSanca ? 'image/webp' : (article.imagem.endsWith('.svg') ? 'image/svg+xml' : 'image/png')} : undefined}
+        image={ogImageUrl}
+        imageDimensions={article.imagemAlt ? {width: 1200, height: isSanca ? 675 : (article.imagem.endsWith('.svg') ? 630 : 800), mimeType: isSanca ? 'image/webp' : (article.imagem.endsWith('.svg') ? 'image/jpeg' : 'image/png')} : undefined}
         type="article"
         jsonLd={{
           "@context": "https://schema.org",

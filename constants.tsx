@@ -708,6 +708,141 @@ Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A vis
     ],
     tempoLeitura: "5 min de leitura",
     categoria: "Divisórias para Escritórios"
+  },
+  {
+    slug: "divisoria-acustica-sala-de-reuniao-curitiba",
+    titulo: "Divisória Acústica para Sala de Reunião em Curitiba: Privacidade sem Obra Pesada",
+    resumo: "Como criar uma sala de reunião reservada no escritório em Curitiba: Eucatex ou drywall com lã mineral, porta, visor e forro decidindo a acústica.",
+    conteudo: `Reunião que vaza para o corredor, videoconferência ouvida pela sala ao lado, negociação que todo o escritório acompanha: em Curitiba, a sala de reunião é o ambiente onde o isolamento acústico mais faz falta — e onde uma divisória mal especificada mais decepciona. A boa notícia é que dá para criar uma sala de reunião reservada dentro do escritório atual, sem obra pesada, combinando os sistemas que a Decorart Divisórias instala todos os dias.
+
+A Decorart fornece e instala divisórias para escritórios em Curitiba e na Região Metropolitana, com painéis modulares de Eucatex (Eucplac/Naval) de 35mm, perfis de aço galvanizado estrutural e, quando o silêncio é prioridade, drywall com isolamento termoacústico em lã mineral. Este guia mostra como especificar a sala de reunião para ela funcionar de verdade.
+
+### 1. Primeiro, defina o nível de privacidade que você precisa
+
+Nem toda sala de reunião pede o mesmo isolamento. Vale separar três situações:
+
+- **Reuniões internas do dia a dia:** a divisória modular de Eucatex organiza o espaço, fecha visualmente e reduz bem a propagação da voz. Para a maioria dos escritórios no Batel, no Centro ou no Água Verde, ela resolve com montagem rápida e limpa.
+- **Negociações, RH e atendimento sigiloso:** aqui o drywall com lã mineral é o sistema indicado, porque a parede em gesso acartonado com isolamento termoacústico entrega um nível de reserva superior, com acabamento liso idêntico ao de uma parede de alvenaria.
+- **Sala híbrida, com visor:** o visor de vidro mantém a luz natural e a sensação de abertura, mas é o ponto mais sensível para o som. Visor duplo ajuda mais que o simples, e o temperado é a opção de segurança para áreas de maior circulação.
+
+Definir esse nível antes do orçamento evita pagar por isolamento que você não precisa — ou descobrir depois que a sala não ficou reservada o bastante.
+
+### 2. Porta, visor e forro: os três pontos que decidem a acústica
+
+A parede é só parte do conjunto. Três itens costumam decidir se a conversa fica dentro da sala:
+
+- **Porta completa combinando com os painéis:** porta bem ajustada, sem folgas exageradas, é essencial. Informe no projeto se a sala terá fechadura, porque isso muda a especificação.
+- **Visor na medida certa:** visor grande demais em sala sigilosa é contradição. Em salas de diretoria e reunião reservada, muita gente prefere porta fechada sem visor e compensa a luz com iluminação bem planejada.
+- **Forro sobre a sala:** se o forro é compartilhado com o restante do escritório, o som pode passar por cima da divisória. O forro modular em PVC ou fibra mineral fecha o teto da sala e ajuda no conforto acústico e térmico do conjunto.
+
+Na visita técnica gratuita em Curitiba, a equipe avalia esses três pontos no local e indica a combinação adequada ao seu uso real, sem promessa genérica.
+
+### 3. Eucatex ou drywall na sala de reunião?
+
+A divisória de Eucatex é modular, já vem pré-acabada de fábrica, monta rápido — em média, um ambiente comercial de 100m² pode ter suas divisórias instaladas em apenas 2 a 3 dias úteis — e pode ser desmontada e reaproveitada em caso de mudança de leiaute ou de endereço, o que pesa muito em imóvel alugado.
+
+O drywall é fixo, tem acabamento de alvenaria e permite o melhor isolamento acústico com lã mineral. Em muitos projetos os dois sistemas convivem: Eucatex dividindo as estações de trabalho e a recepção, e drywall acústico fechando justamente a sala de reunião e a diretoria. É a forma de concentrar o investimento onde o silêncio importa.
+
+### 4. O que informar para orçar a sua sala de reunião
+
+Para o orçamento sair certo de primeira, envie pelo WhatsApp as medidas do espaço, fotos do ambiente e estas informações: quantas pessoas a sala precisa acomodar, se haverá visor (simples, duplo ou temperado), se a porta precisa de fechadura, se o forro entra no projeto e qual o nível de privacidade esperado. Com isso, a equipe devolve o orçamento em poucas horas.
+
+### Como pedir o orçamento
+
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A visita técnica em Curitiba é gratuita e define medidas, materiais e prazos. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+    data: "15/12/2026",
+    dataISO: "2026-12-15",
+    imagem: "/assets/img/blog/divisoria-acustica-sala-de-reuniao-curitiba.svg",
+    imagemAlt: "Sala de reunião corporativa em Curitiba fechada com divisórias e visores de vidro, com telefone e endereço da Decorart Divisórias no rodapé da imagem",
+    tempoLeitura: "5 min de leitura",
+    categoria: "Divisórias para Escritórios",
+    faq: [
+    {
+      pergunta: "Divisória de Eucatex isola o som da sala de reunião?",
+      resposta: "Ela organiza o espaço, fecha visualmente e reduz bem a propagação da voz, atendendo as reuniões internas do dia a dia. Para negociações e atendimento sigiloso, o drywall com isolamento termoacústico em lã mineral entrega um nível de reserva superior."
+    },
+    {
+      pergunta: "Visor de vidro atrapalha a acústica da sala?",
+      resposta: "O visor é o ponto mais sensível para o som. Visor duplo ajuda mais que o simples, e o temperado é a opção de segurança para áreas de maior circulação. Em sala sigilosa, muita gente prefere porta fechada sem visor."
+    },
+    {
+      pergunta: "Preciso de forro sobre a sala de reunião?",
+      resposta: "Se o forro é compartilhado com o restante do escritório, o som pode passar por cima da divisória. O forro modular em PVC ou fibra mineral fecha o teto da sala e ajuda no conforto acústico e térmico."
+    },
+    {
+      pergunta: "Posso combinar Eucatex e drywall no mesmo escritório?",
+      resposta: "Sim, é comum: Eucatex dividindo estações de trabalho e recepção, e drywall acústico fechando a sala de reunião e a diretoria, concentrando o investimento onde o silêncio importa."
+    },
+    {
+      pergunta: "Qual é a garantia da instalação?",
+      resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
+    }
+    ]
+  },
+  {
+    slug: "forro-modular-para-escritorio-curitiba",
+    titulo: "Forro Modular para Escritório em Curitiba: PVC ou Mineral, Iluminação e Manutenção",
+    resumo: "Forro modular em PVC ou fibra mineral para escritório em Curitiba: entreforro acessível, iluminação embutida, acústica e o que informar no orçamento.",
+    conteudo: `Quem reforma ou monta um escritório em Curitiba costuma olhar primeiro para as divisórias e deixar o teto para depois — até perceber que é o forro que esconde a fiação, recebe a iluminação, ajuda no conforto térmico e acústico e define a cara do ambiente. O forro modular é a escolha mais prática para escritórios, salas comerciais e clínicas, e este guia explica por quê e como especificar o seu.
+
+A Decorart Divisórias fornece e instala forros modulares em PVC e fibra mineral em Curitiba e na Região Metropolitana, como complemento das divisórias de Eucatex e do drywall. São mais de 15 anos de tradição atendendo escritórios, clínicas, comércios e indústrias.
+
+### 1. O que é o forro modular e onde ele funciona melhor
+
+O forro modular é formado por placas apoiadas em uma estrutura metálica aparente ou oculta, formando um teto plano e uniforme. Ele funciona especialmente bem em escritórios e salas comerciais porque:
+
+- **Esconde a infraestrutura:** fiação, dutos de ar-condicionado e tubulações ficam no entreforro, fora da vista.
+- **Permite manutenção sem quebra-quebra:** nos sistemas removíveis, as placas saem e voltam para acessar o entreforro, sem demolir o teto.
+- **Recebe iluminação embutida:** luminárias e spots se integram ao desenho do teto, inclusive combinando com sanca de gesso com LED na recepção ou na sala de reunião.
+- **Acompanha o leiaute:** quando as divisórias mudam de lugar, o forro modular se adapta com muito mais facilidade que um teto fixo.
+
+### 2. PVC ou fibra mineral no escritório?
+
+Os dois sistemas são modulares, mas atendem prioridades diferentes. O forro em PVC é leve, resistente à umidade e fácil de limpar — boa pedida para áreas de apoio, copas e ambientes com maior umidade. O forro modular mineral tem apelo maior em conforto acústico, o que ajuda em escritórios abertos e salas de reunião, onde o eco atrapalha a concentração e as videoconferências.
+
+Na prática, muita empresa combina: mineral nas salas de trabalho e de reunião, PVC nas áreas molhadas e de serviço. A visita técnica gratuita em Curitiba avalia umidade, altura do pé-direito e uso de cada ambiente antes de indicar o sistema.
+
+### 3. Forro e divisória precisam ser pensados juntos
+
+O erro mais comum é orçar divisória e forro separados, com fornecedores diferentes e sem conversa entre os projetos. Quando os dois entram no mesmo orçamento, a equipe define a altura final das salas, o encontro da divisória com o teto e a passagem de fiação e ar-condicionado de uma vez — o que também importa para a acústica, porque o som não deve passar por cima da divisória pelo entreforro compartilhado.
+
+Se o seu escritório é alugado, vale saber: assim como as divisórias modulares, o forro modular é uma solução de montagem limpa, sem a poeira e o entulho de uma obra tradicional, e pode ser removido ao término do contrato de locação.
+
+### 4. O que informar para orçar o forro do seu escritório
+
+Envie pelo WhatsApp as medidas dos ambientes, fotos do teto atual e informe: altura do pé-direito, se há ar-condicionado e dutos no entreforro, onde ficam os pontos de iluminação desejados e se as divisórias também entram no projeto. Com essas informações, a equipe devolve o orçamento em poucas horas e agenda a visita técnica gratuita em Curitiba para fechar medidas e materiais.
+
+### Como pedir o orçamento
+
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A Decorart atende Curitiba e a Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — com garantia de 5 anos em todas as instalações, cobrindo alinhamento, estrutura e materiais.`,
+    data: "15/12/2026",
+    dataISO: "2026-12-15",
+    imagem: "/assets/img/blog/forro-modular-para-escritorio-curitiba.svg",
+    imagemAlt: "Escritório em Curitiba com forro modular e iluminação embutida, com telefone e endereço da Decorart Divisórias no rodapé da imagem",
+    tempoLeitura: "5 min de leitura",
+    categoria: "Forros",
+    faq: [
+    {
+      pergunta: "Forro modular em PVC ou mineral: qual é melhor para escritório?",
+      resposta: "O PVC é leve, resistente à umidade e fácil de limpar, ideal para áreas de apoio e copas. O mineral tem apelo maior em conforto acústico, ajudando em escritórios abertos e salas de reunião. Muita empresa combina os dois."
+    },
+    {
+      pergunta: "Consigo acessar a fiação depois de instalar o forro modular?",
+      resposta: "Sim. Nos sistemas removíveis, as placas saem e voltam para acessar o entreforro — fiação, dutos de ar-condicionado e tubulações — sem demolir o teto."
+    },
+    {
+      pergunta: "Forro modular funciona em escritório alugado?",
+      resposta: "Sim. É uma solução de montagem limpa, sem poeira e entulho de obra tradicional, e pode ser removida ao término do contrato de locação, assim como as divisórias modulares."
+    },
+    {
+      pergunta: "Devo orçar forro e divisórias juntos?",
+      resposta: "Sim. No mesmo orçamento a equipe define altura das salas, encontro da divisória com o teto e passagem de fiação e ar-condicionado de uma vez, o que também importa para a acústica."
+    },
+    {
+      pergunta: "Qual é a garantia da instalação?",
+      resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
+    }
+    ]
   }
 ];
 

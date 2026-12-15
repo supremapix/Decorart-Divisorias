@@ -132,6 +132,14 @@
       "destination": "/_artigos/divisoria-para-escritorio-alugado-curitiba.html"
     },
     {
+      "source": "/artigos/divisoria-acustica-sala-de-reuniao-curitiba",
+      "destination": "/_artigos/divisoria-acustica-sala-de-reuniao-curitiba.html"
+    },
+    {
+      "source": "/artigos/forro-modular-para-escritorio-curitiba",
+      "destination": "/_artigos/forro-modular-para-escritorio-curitiba.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

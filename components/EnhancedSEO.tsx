@@ -27,7 +27,7 @@ export const EnhancedSEO: React.FC<SEOProps> = ({
   const fullCanonical = canonical.startsWith('https://') ? canonical : `${baseUrl}${path}`;
   
   // Imagem de preview social (OG Image) - Força absoluto para compatibilidade total
-  const socialImage = image?.startsWith('http') ? image : `${baseUrl}/logo192.png`;
+  const socialImage = image?.startsWith('http') ? image : 'https://www.decorartdivisorias.com.br/og-decorart.jpg';
   
   return (
     <Helmet>

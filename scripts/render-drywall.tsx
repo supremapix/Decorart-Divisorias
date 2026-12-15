@@ -15,6 +15,7 @@ import { DRYWALL_BASE, DRYWALL_SERVICES, DRYWALL_SITE, DRYWALL_WHATSAPP, drywall
 const pageHtml = readFileSync('dist/index.html', 'utf8');
 if (!/<div id="root"><\/div>/.test(pageHtml)) throw new Error('Vite did not emit the expected #root shell');
 const htmlWithoutTitle = pageHtml.replace(/<title>[^<]*<\/title>/i, '');
+const htmlShell = htmlWithoutTitle.replace(/<!-- og-static:[\s\S]*?<!-- \/og-static -->/, '');
 const sitemap = readFileSync('dist/sitemap.xml', 'utf8');
 const routes = [{ path: DRYWALL_BASE, file: 'central', service: undefined }, ...DRYWALL_SERVICES.map(service => ({
   path: drywallPath(service.slug), file: service.slug, service,
@@ -27,7 +28,7 @@ for (const {path, file, service} of routes) {
   const body = renderToStaticMarkup(<HelmetProvider context={context}><DrywallSection service={service} /></HelmetProvider>);
   const meta = context.helmet;
   const head = [meta.title, meta.meta, meta.link, meta.script].map(item => item.toString()).join('\n');
-  const html = htmlWithoutTitle.replace('</head>', head + '\n</head>').replace('<div id="root"></div>', () => '<div id="root">' + body + '</div>');
+  const html = htmlShell.replace('</head>', head + '\n</head>').replace('<div id="root"></div>', () => '<div id="root">' + body + '</div>');
   const canonical = DRYWALL_SITE + path;
   const destination = '/_drywall/' + file + '.html';
   if (!head.includes('href="' + canonical + '"') ||
@@ -60,7 +61,7 @@ for (const {path,file,article} of articleRoutes) {
       throw new Error('Sanca article editorial checks failed');
     }
   }
-  const html = htmlWithoutTitle.replace('</head>', head + '\n</head>').replace('<div id="root"></div>', () => '<div id="root">' + body + '</div>');
+  const html = htmlShell.replace('</head>', head + '\n</head>').replace('<div id="root"></div>', () => '<div id="root">' + body + '</div>');
   writeFileSync('dist'+destination,html,'utf8');
 }
 console.log('Validated and prerendered ' + articleRoutes.length + ' Decorart blog routes');

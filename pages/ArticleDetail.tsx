@@ -115,7 +115,7 @@ export const ArticleDetail: React.FC = () => {
           <div className="grid grid-cols-1 gap-12">
             
             <div className="space-y-8">
-              <div className={`rounded-3xl overflow-hidden shadow-2xl bg-gray-100 ${isSanca ? 'aspect-video' : 'h-80'}`}>
+              <div className={`rounded-3xl overflow-hidden shadow-2xl bg-gray-100 ${isSanca ? 'aspect-video' : (article.imagem.endsWith('.svg') ? 'aspect-[4/3]' : 'h-80')}`}>
                 {isSanca ? <img src={article.imagem} alt={article.imagemAlt} width={1200} height={675} className="w-full h-full object-cover" /> : <SafeImage 
                   src={article.imagem} 
                   alt={article.imagemAlt ?? article.titulo} 

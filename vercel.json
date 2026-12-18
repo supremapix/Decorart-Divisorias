@@ -140,6 +140,14 @@
       "destination": "/_artigos/forro-modular-para-escritorio-curitiba.html"
     },
     {
+      "source": "/artigos/divisoria-para-escola-e-curso-em-curitiba",
+      "destination": "/_artigos/divisoria-para-escola-e-curso-em-curitiba.html"
+    },
+    {
+      "source": "/artigos/divisoria-naval-ou-eucatex-curitiba",
+      "destination": "/_artigos/divisoria-naval-ou-eucatex-curitiba.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

@@ -843,6 +843,143 @@ Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A Dec
       resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
     }
     ]
+  },
+  {
+    slug: "divisoria-para-escola-e-curso-em-curitiba",
+    titulo: "Divisória para Escola e Curso em Curitiba: Salas Novas sem Interditar o Prédio",
+    resumo: "Como criar salas de aula, secretaria e coordenação em escolas e cursos em Curitiba com divisórias de Eucatex e drywall acústico, sem obra pesada.",
+    conteudo: `Escola que cresce ganha turma nova no meio do ano, curso livre que abre uma sala de reforço, faculdade que precisa de uma secretaria separada da sala dos professores: em Curitiba, instituições de ensino mudam de leiaute o tempo todo — e obra tradicional, com poeira, barulho e entulho, não combina com aula acontecendo. É por isso que as divisórias modulares viraram a solução padrão para dividir ambientes de ensino sem interditar o prédio.
+
+A Decorart Divisórias fornece e instala divisórias de Eucatex, drywall e forros modulares em Curitiba e na Região Metropolitana, com mais de 15 anos de tradição atendendo escritórios, clínicas, comércios, indústrias e instituições de ensino. Este guia mostra como planejar a divisão da sua escola ou curso.
+
+### 1. Onde as divisórias entram numa escola ou curso
+
+Os usos mais pedidos por escolas, cursos livres e centros de treinamento são:
+
+- **Salas de aula novas:** turmas que crescem ou cursos que abrem horários novos pedem salas fechadas, com porta completa e, quando a turma é de conversação ou música, atenção redobrada ao som.
+- **Secretaria e atendimento aos pais:** a secretaria recebe público o dia todo e precisa ficar separada da circulação dos alunos, com visor para enxergar quem chega.
+- **Coordenação e sala dos professores:** ambientes de trabalho e reunião que pedem reserva, sem fechar a luz natural de todo o andar.
+- **Laboratório, biblioteca e sala de reforço:** espaços de uso específico que nascem de um salão grande subdividido, sem mexer na estrutura do prédio.
+
+### 2. Eucatex ou drywall nas salas de aula?
+
+A divisória de Eucatex é modular, já vem pré-acabada de fábrica, monta rápido e pode ser desmontada e reaproveitada quando a escola muda de leiaute ou de endereço — o que acontece bastante em imóvel alugado. Para secretaria, coordenação e salas de apoio, ela costuma resolver com montagem limpa e sem interditar o restante do prédio.
+
+O drywall é fixo, tem acabamento idêntico ao de alvenaria e permite isolamento termoacústico com lã mineral. Ele é o indicado onde o som é o problema: sala de música, sala de idiomas com conversação, sala de aula ao lado de outra turma e ambientes de prova ou atendimento individual.
+
+Na prática, os dois sistemas convivem: Eucatex nas áreas administrativas e drywall acústico nas salas onde o silêncio faz parte da aula.
+
+### 3. Porta, visor e forro no ambiente de ensino
+
+Três itens decidem se o ambiente funciona no dia a dia:
+
+- **Porta completa combinando com os painéis:** em escola, a porta abre e fecha o dia inteiro; informe no projeto se precisa de fechadura, porque isso muda a especificação.
+- **Visor de vidro:** na secretaria e na coordenação, o visor simples, duplo ou temperado mantém a visão de quem chega e a luz natural circulando. O temperado é a opção de segurança para áreas de maior circulação de alunos.
+- **Forro modular:** o forro em PVC ou fibra mineral esconde fiação e dutos, recebe a iluminação das salas e ajuda no conforto acústico e térmico — e as placas removíveis permitem manutenção no entreforro sem quebra-quebra nas férias ou no fim de semana.
+
+### 4. Quando fazer a instalação
+
+Como a montagem das divisórias modulares é limpa e rápida — em média, um ambiente comercial de 100m² pode ter suas divisórias instaladas em apenas 2 a 3 dias úteis — muita escola agenda a instalação para o recesso ou para um fim de semana prolongado, e recebe os alunos já com as salas prontas. A visita técnica gratuita em Curitiba define medidas, materiais e o melhor momento de executar.
+
+### O que informar para orçar a sua escola ou curso
+
+Envie pelo WhatsApp as medidas do espaço, fotos do ambiente e informe: quantas salas você precisa criar, se haverá visores, se as portas precisam de fechadura, se o forro entra no projeto e quais salas pedem isolamento de som. Com isso, a equipe devolve o orçamento em poucas horas.
+
+### Como pedir o orçamento
+
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A visita técnica em Curitiba é gratuita. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+    data: "18/12/2026",
+    dataISO: "2026-12-18",
+    imagem: "/assets/img/blog/divisoria-para-escola-e-curso-em-curitiba.svg",
+    imagemAlt: "Sala de aula em Curitiba dividida com divisórias modulares e porta completa, com telefone e endereço da Decorart Divisórias no rodapé da imagem",
+    tempoLeitura: "5 min de leitura",
+    categoria: "Divisórias Comerciais",
+    faq: [
+    {
+      pergunta: "Divisória de Eucatex serve para sala de aula?",
+      resposta: "Sim. Ela é modular, pré-acabada de fábrica, monta rápido e pode ser desmontada e reaproveitada em mudança de leiaute ou de endereço. Para salas onde o som é o problema, como música e idiomas, o indicado é o drywall com isolamento termoacústico em lã mineral."
+    },
+    {
+      pergunta: "Preciso interditar a escola durante a instalação?",
+      resposta: "A montagem das divisórias modulares é limpa e rápida, sem poeira e entulho de obra tradicional. Muita escola agenda a instalação para o recesso ou um fim de semana prolongado e recebe os alunos com as salas prontas."
+    },
+    {
+      pergunta: "Dá para ter visor na secretaria e na coordenação?",
+      resposta: "Sim. Os quadros com visores de vidro simples, duplo ou temperado mantêm a visão de quem chega e a luz natural circulando; o temperado é a opção de segurança para áreas de maior circulação de alunos."
+    },
+    {
+      pergunta: "O forro entra no projeto da escola?",
+      resposta: "Pode entrar. O forro modular em PVC ou fibra mineral esconde fiação e dutos, recebe a iluminação e permite manutenção no entreforro sem quebra-quebra, removendo as placas."
+    },
+    {
+      pergunta: "Qual é a garantia da instalação?",
+      resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
+    }
+    ]
+  },
+  {
+    slug: "divisoria-naval-ou-eucatex-curitiba",
+    titulo: "Divisória Naval ou Eucatex em Curitiba: Qual Escolher para o Seu Escritório?",
+    resumo: "Eucatex (Eucplac) ou naval em Curitiba: o que os dois painéis modulares têm em comum, onde cada um é indicado e quando o drywall acústico entra no projeto.",
+    conteudo: `Quem pesquisa divisória para escritório em Curitiba encontra dois nomes o tempo todo: Eucatex e naval. Os dois são painéis modulares usados para dividir ambientes comerciais sem obra de alvenaria — e a Decorart Divisórias fornece e instala os dois (painéis Eucplac/Naval de 35mm, com perfis de aço galvanizado estrutural). Então qual escolher? A resposta depende do uso do ambiente, da umidade do local e do que você espera de acabamento e reaproveitamento.
+
+### 1. O que os dois sistemas têm em comum
+
+Eucatex e naval fazem parte da mesma família de divisórias modulares que a Decorart instala em Curitiba e na Região Metropolitana:
+
+- **Montagem rápida e limpa:** sem a poeira e o entulho de uma parede de alvenaria; em média, um ambiente comercial de 100m² pode ter suas divisórias instaladas em apenas 2 a 3 dias úteis.
+- **Painéis pré-acabados de fábrica:** o ambiente fica pronto para uso assim que a montagem termina, sem pintura posterior.
+- **Portas e visores combinando:** portas completas na cor dos painéis e quadros com visores de vidro simples, duplo ou temperado para a luz natural circular.
+- **Reaproveitamento:** por serem modulares e fixados de forma não destrutiva, os painéis podem ser desmontados e reaproveitados em mudança de leiaute ou de endereço — decisivo em escritório alugado.
+
+### 2. Onde cada um costuma ser indicado
+
+Sem promessa genérica: a indicação final sai da visita técnica, que avalia o ambiente. Mas, como ponto de partida:
+
+- **Eucatex (Eucplac):** é o painel mais pedido para escritórios, salas comerciais, recepções e áreas administrativas em geral. Tem grande variedade de padrões e cores, o que facilita combinar com a identidade da empresa e com as portas do conjunto.
+- **Naval:** é a alternativa tradicionalmente escolhida quando o projeto pede um painel de miolo mais robusto para áreas de maior circulação e uso intenso, como corredores internos, áreas operacionais e ambientes de apoio.
+
+Nos dois casos, quem decide é o conjunto: largura dos vãos, altura do pé-direito, presença de visores e o nível de privacidade que cada sala pede.
+
+### 3. E quando nenhum dos dois resolve sozinho?
+
+Se a prioridade é isolamento de som — sala de reunião sigilosa, diretoria, atendimento de RH — o sistema indicado costuma ser o drywall com isolamento termoacústico em lã mineral, que a Decorart também instala. É comum o mesmo escritório combinar: Eucatex ou naval dividindo estações de trabalho e recepção, e drywall fechando as salas reservadas. O forro modular em PVC ou fibra mineral completa o conjunto, escondendo fiação e ajudando no conforto acústico.
+
+### 4. O que informar para orçar
+
+Para o orçamento sair certo de primeira, envie pelo WhatsApp as medidas do espaço, fotos do ambiente e informe: quantas salas você quer criar, se haverá visores (simples, duplo ou temperado), se as portas precisam de fechadura, se o forro entra no projeto e se alguma sala pede isolamento de som reforçado. Com isso, a equipe devolve o orçamento em poucas horas e agenda a visita técnica gratuita em Curitiba para confirmar material e medidas.
+
+### Como pedir o orçamento
+
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A Decorart atende Curitiba e a Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — com garantia de 5 anos em todas as instalações, cobrindo alinhamento, estrutura e materiais. São mais de 15 anos de tradição em divisórias para escritórios e empresas.`,
+    data: "18/12/2026",
+    dataISO: "2026-12-18",
+    imagem: "/assets/img/blog/divisoria-naval-ou-eucatex-curitiba.svg",
+    imagemAlt: "Escritório em Curitiba dividido com painéis modulares de divisória e visores de vidro, com telefone e endereço da Decorart Divisórias no rodapé da imagem",
+    tempoLeitura: "5 min de leitura",
+    categoria: "Divisórias para Escritórios",
+    faq: [
+    {
+      pergunta: "Qual é a diferença entre divisória naval e Eucatex?",
+      resposta: "Os dois são painéis modulares pré-acabados de fábrica, com montagem rápida e limpa e possibilidade de reaproveitamento. O Eucatex (Eucplac) é o mais pedido para escritórios e áreas administrativas, com grande variedade de padrões e cores; o naval é a alternativa tradicional para áreas de maior circulação e uso intenso. A indicação final sai da visita técnica."
+    },
+    {
+      pergunta: "Divisória modular pode ser reaproveitada em outro endereço?",
+      resposta: "Sim. Por ser modular e fixada de forma não destrutiva, ela pode ser desmontada e reaproveitada em mudança de leiaute ou de endereço, o que pesa muito em escritório alugado."
+    },
+    {
+      pergunta: "Eucatex e naval aceitam porta e visor de vidro?",
+      resposta: "Sim. Os dois sistemas recebem portas completas combinando com a cor dos painéis e quadros com visores de vidro simples, duplo ou temperado."
+    },
+    {
+      pergunta: "Quando devo escolher drywall em vez de Eucatex ou naval?",
+      resposta: "Quando a prioridade é isolamento de som, como sala de reunião sigilosa, diretoria e atendimento de RH, o drywall com isolamento termoacústico em lã mineral costuma ser o indicado. Os sistemas podem conviver no mesmo escritório."
+    },
+    {
+      pergunta: "Qual é a garantia da instalação?",
+      resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
+    }
+    ]
   }
 ];
 

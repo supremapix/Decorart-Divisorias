@@ -148,6 +148,14 @@
       "destination": "/_artigos/divisoria-naval-ou-eucatex-curitiba.html"
     },
     {
+      "source": "/artigos/divisoria-para-coworking-curitiba",
+      "destination": "/_artigos/divisoria-para-coworking-curitiba.html"
+    },
+    {
+      "source": "/artigos/forro-de-pvc-para-comercio-curitiba",
+      "destination": "/_artigos/forro-de-pvc-para-comercio-curitiba.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

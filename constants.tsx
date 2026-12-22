@@ -980,6 +980,144 @@ Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A Dec
       resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
     }
     ]
+  },
+  {
+    slug: "divisoria-para-coworking-curitiba",
+    titulo: "Divisória para Coworking em Curitiba: Salas Flexíveis sem Parar a Operação",
+    resumo: "Como criar salas privativas, sala de reunião e cabines em coworkings em Curitiba com divisórias de Eucatex e drywall acústico, sem interditar o espaço.",
+    conteudo: `Coworking que abre sala nova a cada trimestre, escritório compartilhado que precisa de uma sala de reunião reservada e estações que mudam de tamanho conforme o cliente entra ou sai: em Curitiba, esse tipo de operação vive de leiaute flexível — e obra tradicional, com poeira e entulho, não combina com espaço funcionando e cliente trabalhando ao lado.
+
+A Decorart Divisórias fornece e instala divisórias de Eucatex, drywall e forros modulares em Curitiba e na Região Metropolitana, com mais de 15 anos de tradição atendendo escritórios, clínicas, comércios e coworkings. Este guia mostra como planejar a divisão de um espaço compartilhado.
+
+### 1. Onde as divisórias entram num coworking
+
+Os usos mais pedidos por coworkings e escritórios compartilhados são:
+
+- **Salas privativas novas:** empresas pequenas que crescem dentro do coworking pedem sala fechada própria, com porta completa e visor para a luz natural circular.
+- **Sala de reunião compartilhada:** o ambiente mais disputado do espaço; pede reserva de som para videoconferência e negociação sem vazar para as estações.
+- **Estações e áreas de apoio:** recepção, copa, cabines de ligação e áreas administrativas separadas da circulação dos membros.
+- **Ampliação por etapas:** salas que nascem de um salão grande subdividido, sem mexer na estrutura do prédio e sem interditar o restante do andar.
+
+### 2. Eucatex ou drywall no espaço compartilhado?
+
+A divisória de Eucatex é modular, já vem pré-acabada de fábrica, monta rápido e pode ser desmontada e reaproveitada quando o leiaute muda — rotina num coworking. Para salas privativas, recepção e áreas administrativas, ela costuma resolver com montagem limpa e rápida: em média, um ambiente comercial de 100m² pode ter suas divisórias instaladas em apenas 2 a 3 dias úteis.
+
+O drywall é fixo, tem acabamento idêntico ao de alvenaria e permite isolamento termoacústico com lã mineral. Ele é o indicado onde o som é o problema: sala de reunião, cabines de videoconferência e salas de atendimento individual.
+
+Na prática, os dois sistemas convivem: Eucatex nas salas que podem mudar de lugar e drywall acústico nas salas onde o silêncio faz parte do serviço vendido.
+
+### 3. Porta, visor e forro no coworking
+
+Três itens decidem se o ambiente funciona no dia a dia:
+
+- **Porta completa combinando com os painéis:** em coworking, a porta abre e fecha o dia inteiro; informe no projeto se precisa de fechadura, porque isso muda a especificação.
+- **Visor de vidro:** nas salas privativas, o visor simples, duplo ou temperado mantém a visão da circulação e a luz natural entrando. O temperado é a opção de segurança para áreas de maior circulação.
+- **Forro modular:** o forro em PVC ou fibra mineral esconde fiação e dutos, recebe a iluminação das salas e ajuda no conforto acústico e térmico — e as placas removíveis permitem manutenção no entreforro sem quebra-quebra.
+
+### 4. Instalação sem parar a operação
+
+Como a montagem das divisórias modulares é limpa e rápida, muito coworking agenda a instalação para o fim de semana ou para horários de menor movimento, e abre a semana já com as salas prontas para locação. A visita técnica gratuita em Curitiba define medidas, materiais e o melhor momento de executar.
+
+### O que informar para orçar o seu coworking
+
+Envie pelo WhatsApp as medidas do espaço, fotos do ambiente e informe: quantas salas você precisa criar, se haverá visores, se as portas precisam de fechadura, se o forro entra no projeto e quais salas pedem isolamento de som. Com isso, a equipe devolve o orçamento em poucas horas.
+
+### Como pedir o orçamento
+
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A visita técnica em Curitiba é gratuita. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+    data: "22/12/2026",
+    dataISO: "2026-12-22",
+    imagem: "/assets/img/blog/divisoria-para-coworking-curitiba.svg",
+    imagemAlt: "Coworking em Curitiba dividido com divisórias modulares, salas privativas e visores de vidro, com telefone e endereço da Decorart Divisórias no rodapé da imagem",
+    tempoLeitura: "5 min de leitura",
+    categoria: "Divisórias para Escritórios",
+    faq: [
+    {
+      pergunta: "Divisória de Eucatex serve para coworking?",
+      resposta: "Sim. Ela é modular, pré-acabada de fábrica, monta rápido e pode ser desmontada e reaproveitada quando o leiaute muda, o que é rotina em coworking. Para a sala de reunião e cabines de videoconferência, o indicado é o drywall com isolamento termoacústico em lã mineral."
+    },
+    {
+      pergunta: "Preciso parar a operação do coworking durante a instalação?",
+      resposta: "A montagem das divisórias modulares é limpa e rápida, sem poeira e entulho de obra tradicional. Muito coworking agenda a instalação para o fim de semana ou horários de menor movimento e abre a semana com as salas prontas."
+    },
+    {
+      pergunta: "Dá para ter visor nas salas privativas?",
+      resposta: "Sim. Os quadros com visores de vidro simples, duplo ou temperado mantêm a visão da circulação e a luz natural circulando; o temperado é a opção de segurança para áreas de maior circulação."
+    },
+    {
+      pergunta: "O forro entra no projeto do coworking?",
+      resposta: "Pode entrar. O forro modular em PVC ou fibra mineral esconde fiação e dutos, recebe a iluminação e permite manutenção no entreforro sem quebra-quebra, removendo as placas."
+    },
+    {
+      pergunta: "Qual é a garantia da instalação?",
+      resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
+    }
+    ]
+  },
+  {
+    slug: "forro-de-pvc-para-comercio-curitiba",
+    titulo: "Forro de PVC para Comércio em Curitiba: Prático, Limpo e sem Fechar a Loja",
+    resumo: "Forro de PVC em lojas e comércios em Curitiba: onde funciona melhor, PVC ou fibra mineral, manutenção sem quebra-quebra e como orçar junto com as divisórias.",
+    conteudo: `Loja que reforma sem fechar, restaurante que precisa separar a área de atendimento do apoio, comércio que quer esconder fiação, dutos e tubulações sem rebaixar o teto com obra pesada: em Curitiba, o forro de PVC virou a solução prática para o teto do comércio — leve, resistente à umidade e fácil de limpar. Este guia explica onde ele funciona melhor e como especificar o seu.
+
+A Decorart Divisórias fornece e instala forros modulares em PVC e fibra mineral em Curitiba e na Região Metropolitana, como complemento das divisórias de Eucatex e do drywall que instala em lojas, escritórios, clínicas e comércios em geral. São mais de 15 anos de tradição.
+
+### 1. Por que o comércio escolhe o forro de PVC
+
+O forro modular em PVC é formado por placas ou réguas apoiadas em estrutura própria, formando um teto plano e uniforme. No comércio, ele costuma ser pedido porque:
+
+- **Esconde a infraestrutura:** fiação, dutos de ar-condicionado e tubulações ficam no entreforro, fora da vista do cliente.
+- **Resiste bem à umidade:** é a opção natural para copas, áreas de apoio, banheiros de loja e ambientes que pedem limpeza frequente.
+- **Permite manutenção sem quebra-quebra:** nos sistemas removíveis, as placas saem e voltam para acessar o entreforro, sem demolir o teto nem fechar a loja.
+- **Recebe a iluminação da loja:** luminárias e spots se integram ao desenho do teto, valorizando vitrine e balcão.
+
+### 2. PVC ou fibra mineral no seu comércio?
+
+Os dois sistemas são modulares, mas atendem prioridades diferentes. O forro em PVC é leve, resistente à umidade e fácil de limpar — boa pedida para áreas molhadas, copas e comércios de alimentação e serviços. O forro modular mineral tem apelo maior em conforto acústico, o que ajuda em salões de atendimento e salas onde o eco atrapalha a conversa com o cliente.
+
+Na prática, muito comércio combina: PVC nas áreas de apoio e molhadas, mineral no salão de atendimento. A visita técnica gratuita em Curitiba avalia umidade, altura do pé-direito e uso de cada ambiente antes de indicar o sistema.
+
+### 3. Forro e divisória pensados juntos
+
+Quem reforma a loja costuma orçar divisória e forro ao mesmo tempo — e faz bem. Quando os dois entram no mesmo projeto, a equipe define a altura final dos ambientes, o encontro da divisória com o teto e a passagem de fiação e ar-condicionado de uma vez. Isso também importa para ambientes reservados, porque o som não deve passar por cima da divisória pelo entreforro compartilhado.
+
+Se o ponto é alugado, vale saber: assim como as divisórias modulares, o forro modular é uma solução de montagem limpa, sem a poeira e o entulho de uma obra tradicional.
+
+### 4. O que informar para orçar o forro da sua loja
+
+Envie pelo WhatsApp as medidas do espaço, fotos do teto atual e informe: a área aproximada, se há fiação ou dutos para esconder, se o ambiente tem umidade, se a iluminação entra no projeto e se alguma divisória será instalada junto. Com isso, a equipe devolve o orçamento em poucas horas e agenda a visita técnica gratuita em Curitiba.
+
+### Como pedir o orçamento
+
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A Decorart atende Curitiba e a Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — com garantia de 5 anos em todas as instalações, cobrindo alinhamento, estrutura e materiais.`,
+    data: "22/12/2026",
+    dataISO: "2026-12-22",
+    imagem: "/assets/img/blog/forro-de-pvc-para-comercio-curitiba.svg",
+    imagemAlt: "Loja em Curitiba com forro modular de PVC e iluminação embutida, com telefone e endereço da Decorart Divisórias no rodapé da imagem",
+    tempoLeitura: "5 min de leitura",
+    categoria: "Forros",
+    faq: [
+    {
+      pergunta: "Forro de PVC serve para loja e comércio?",
+      resposta: "Sim. Ele é leve, resistente à umidade e fácil de limpar, esconde fiação e dutos no entreforro e recebe a iluminação da loja. É muito pedido em comércios, áreas de apoio, copas e banheiros de loja."
+    },
+    {
+      pergunta: "Preciso fechar a loja para instalar o forro?",
+      resposta: "A montagem do forro modular é limpa, sem a poeira e o entulho de uma obra tradicional, e as placas removíveis permitem manutenção no entreforro sem demolir o teto."
+    },
+    {
+      pergunta: "PVC ou fibra mineral: qual escolher?",
+      resposta: "O PVC atende melhor áreas úmidas e de limpeza frequente; a fibra mineral tem apelo maior em conforto acústico para salões de atendimento. Os dois podem conviver no mesmo comércio, e a indicação final sai da visita técnica."
+    },
+    {
+      pergunta: "Vale orçar forro e divisória juntos?",
+      resposta: "Sim. No mesmo projeto, a equipe define altura final dos ambientes, encontro da divisória com o teto e passagem de fiação e ar-condicionado de uma vez, evitando som passando por cima da divisória pelo entreforro."
+    },
+    {
+      pergunta: "Qual é a garantia da instalação?",
+      resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
+    }
+    ]
   }
 ];
 

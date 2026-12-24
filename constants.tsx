@@ -4,7 +4,7 @@ import { Box, Zap, DollarSign, Truck, CheckCircle, Building2 } from 'lucide-reac
 
 export const BUSINESS_INFO = {
   name: "Decorart Divisórias",
-  phones: ["(41) 99632-4664", "(41) 98517-1966"],
+  phones: ["(41) 99967-8730", "(41) 98517-1966"],
   whatsapp: "https://wa.me/5541999267150?text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20*Google%20e%20gostaria%20de%20or%C3%A7amento%20de%20Divis%C3%B3rias%3A*",
   email: "contato@decorartdivisorias.com.br",
   address: "Av. Doutor Gastão Vidigal, 2950 - Capão Raso, Curitiba/PR",
@@ -311,7 +311,7 @@ Na recepção e nas salas de reunião da clínica, o visor ajuda a equipe a orga
 
 ### Como pedir o orçamento da divisória para sua clínica
 
-Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. Caso tenha a metragem ou a planta baixa, envie junto: a equipe devolve o orçamento em poucas horas. A visita técnica em Curitiba é gratuita e define medidas, materiais, quantidade de portas e prazos.
+Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. Caso tenha a metragem ou a planta baixa, envie junto: a equipe devolve o orçamento em poucas horas. A visita técnica em Curitiba é gratuita e define medidas, materiais, quantidade de portas e prazos.
 
 Todas as instalações de divisórias da Decorart em Curitiba e na Região Metropolitana têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais. Informe o bairro ou a cidade, o tipo de uso do ambiente e a quantidade de portas para receber uma proposta completa.`,
     data: "07/12/2026",
@@ -382,7 +382,7 @@ O forro de drywall ou gesso tem acabamento contínuo, idêntico ao de um teto de
 
 ### Como pedir o orçamento do forro
 
-Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. Envie as medidas do ambiente, fotos do teto atual e o tipo de uso: a equipe devolve o orçamento em poucas horas. A visita técnica em Curitiba é gratuita e define o sistema ideal, as medidas e os prazos. Todas as instalações da Decorart em Curitiba e na Região Metropolitana têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. Envie as medidas do ambiente, fotos do teto atual e o tipo de uso: a equipe devolve o orçamento em poucas horas. A visita técnica em Curitiba é gratuita e define o sistema ideal, as medidas e os prazos. Todas as instalações da Decorart em Curitiba e na Região Metropolitana têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
     data: "07/12/2026",
     dataISO: "2026-12-07",
     imagem: "/assets/img/blog/forro-pvc-ou-forro-modular-mineral.svg",
@@ -457,7 +457,7 @@ Lembre que o forro de drywall ou gesso tem acesso limitado ao entreforro: qualqu
 
 ### Como pedir o orçamento da sanca de gesso
 
-Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. Envie as medidas do ambiente, fotos do teto atual e o modelo desejado (aberta, fechada ou rasgo de luz): a equipe devolve o orçamento em poucas horas. A visita técnica em Curitiba é gratuita e define o desenho, as medidas e os prazos. Todas as instalações da Decorart em Curitiba e na Região Metropolitana têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. Envie as medidas do ambiente, fotos do teto atual e o modelo desejado (aberta, fechada ou rasgo de luz): a equipe devolve o orçamento em poucas horas. A visita técnica em Curitiba é gratuita e define o desenho, as medidas e os prazos. Todas as instalações da Decorart em Curitiba e na Região Metropolitana têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
     data: "08/12/2026",
     dataISO: "2026-12-08",
     imagem: "/assets/img/blog/sanca-de-gesso-com-led-curitiba.svg",
@@ -532,7 +532,7 @@ O visor ajuda na luz, mas a privacidade acústica tem limite em qualquer sistema
 
 ### Como pedir o orçamento
 
-Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. Caso tenha a metragem ou a planta baixa, envie junto, informando a quantidade de portas e visores desejada: a equipe devolve o orçamento em poucas horas. A visita técnica em Curitiba é gratuita e define medidas, materiais e prazos. Todas as instalações de divisórias da Decorart em Curitiba e na Região Metropolitana têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. Caso tenha a metragem ou a planta baixa, envie junto, informando a quantidade de portas e visores desejada: a equipe devolve o orçamento em poucas horas. A visita técnica em Curitiba é gratuita e define medidas, materiais e prazos. Todas as instalações de divisórias da Decorart em Curitiba e na Região Metropolitana têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
     data: "08/12/2026",
     dataISO: "2026-12-08",
     imagem: "/assets/img/blog/divisoria-eucatex-com-porta-e-visor.svg",
@@ -604,7 +604,7 @@ Galpão tem muita infraestrutura aparente: fiação, dutos, tubulações. O forr
 
 ### Como pedir o orçamento para o seu galpão
 
-Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. Envie as medidas da área, fotos do pavilhão e a lista de salas desejada, informando portas, visores e se o forro entra no projeto: a equipe devolve o orçamento em poucas horas. A visita técnica em Curitiba é gratuita e define medidas, materiais e prazos. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+Para solicitar o orçamento, entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. Envie as medidas da área, fotos do pavilhão e a lista de salas desejada, informando portas, visores e se o forro entra no projeto: a equipe devolve o orçamento em poucas horas. A visita técnica em Curitiba é gratuita e define medidas, materiais e prazos. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
     data: "11/12/2026",
     dataISO: "2026-12-11",
     imagem: "/assets/img/blog/divisoria-para-industria-e-galpao-curitiba.svg",
@@ -674,7 +674,7 @@ Metragem ou planta baixa da sala, fotos do espaço atual, quantidade de salas e 
 
 ### Como pedir o orçamento
 
-Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A visita técnica em Curitiba é gratuita e define medidas, materiais e prazos, inclusive as regras do prédio comercial. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais. A Decorart fica na Av. Doutor Gastão Vidigal, 2950, no Capão Raso, em Curitiba/PR.`,
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. A visita técnica em Curitiba é gratuita e define medidas, materiais e prazos, inclusive as regras do prédio comercial. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais. A Decorart fica na Av. Doutor Gastão Vidigal, 2950, no Capão Raso, em Curitiba/PR.`,
     data: "11/12/2026",
     dataISO: "2026-12-11",
     imagem: "/assets/img/blog/divisoria-para-escritorio-alugado-curitiba.svg",
@@ -749,7 +749,7 @@ Para o orçamento sair certo de primeira, envie pelo WhatsApp as medidas do espa
 
 ### Como pedir o orçamento
 
-Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A visita técnica em Curitiba é gratuita e define medidas, materiais e prazos. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. A visita técnica em Curitiba é gratuita e define medidas, materiais e prazos. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
     data: "15/12/2026",
     dataISO: "2026-12-15",
     imagem: "/assets/img/blog/divisoria-acustica-sala-de-reuniao-curitiba.svg",
@@ -814,7 +814,7 @@ Envie pelo WhatsApp as medidas dos ambientes, fotos do teto atual e informe: alt
 
 ### Como pedir o orçamento
 
-Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A Decorart atende Curitiba e a Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — com garantia de 5 anos em todas as instalações, cobrindo alinhamento, estrutura e materiais.`,
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. A Decorart atende Curitiba e a Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — com garantia de 5 anos em todas as instalações, cobrindo alinhamento, estrutura e materiais.`,
     data: "15/12/2026",
     dataISO: "2026-12-15",
     imagem: "/assets/img/blog/forro-modular-para-escritorio-curitiba.svg",
@@ -887,7 +887,7 @@ Envie pelo WhatsApp as medidas do espaço, fotos do ambiente e informe: quantas 
 
 ### Como pedir o orçamento
 
-Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A visita técnica em Curitiba é gratuita. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. A visita técnica em Curitiba é gratuita. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
     data: "18/12/2026",
     dataISO: "2026-12-18",
     imagem: "/assets/img/blog/divisoria-para-escola-e-curso-em-curitiba.svg",
@@ -951,7 +951,7 @@ Para o orçamento sair certo de primeira, envie pelo WhatsApp as medidas do espa
 
 ### Como pedir o orçamento
 
-Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A Decorart atende Curitiba e a Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — com garantia de 5 anos em todas as instalações, cobrindo alinhamento, estrutura e materiais. São mais de 15 anos de tradição em divisórias para escritórios e empresas.`,
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. A Decorart atende Curitiba e a Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — com garantia de 5 anos em todas as instalações, cobrindo alinhamento, estrutura e materiais. São mais de 15 anos de tradição em divisórias para escritórios e empresas.`,
     data: "18/12/2026",
     dataISO: "2026-12-18",
     imagem: "/assets/img/blog/divisoria-naval-ou-eucatex-curitiba.svg",
@@ -1024,7 +1024,7 @@ Envie pelo WhatsApp as medidas do espaço, fotos do ambiente e informe: quantas 
 
 ### Como pedir o orçamento
 
-Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A visita técnica em Curitiba é gratuita. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. A visita técnica em Curitiba é gratuita. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
     data: "22/12/2026",
     dataISO: "2026-12-22",
     imagem: "/assets/img/blog/divisoria-para-coworking-curitiba.svg",
@@ -1089,7 +1089,7 @@ Envie pelo WhatsApp as medidas do espaço, fotos do teto atual e informe: a áre
 
 ### Como pedir o orçamento
 
-Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99632-4664. A Decorart atende Curitiba e a Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — com garantia de 5 anos em todas as instalações, cobrindo alinhamento, estrutura e materiais.`,
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. A Decorart atende Curitiba e a Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — com garantia de 5 anos em todas as instalações, cobrindo alinhamento, estrutura e materiais.`,
     data: "22/12/2026",
     dataISO: "2026-12-22",
     imagem: "/assets/img/blog/forro-de-pvc-para-comercio-curitiba.svg",

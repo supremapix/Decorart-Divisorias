@@ -57,7 +57,7 @@ export const Footer: React.FC = () => {
               </li>
               <li className="flex items-center">
                 <Phone size={18} className="text-gold mr-3 shrink-0" />
-                <span>{BUSINESS_INFO.phones[0]}</span>
+                <a href={`tel:+55${BUSINESS_INFO.phones[0].replace(/\D/g, '')}`} className="hover:text-gold transition-colors">{BUSINESS_INFO.phones[0]}</a>
               </li>
               <li className="flex items-center">
                 <Mail size={18} className="text-gold mr-3 shrink-0" />

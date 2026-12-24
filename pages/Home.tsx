@@ -339,7 +339,7 @@ export const Home: React.FC = () => {
             <a href={BUSINESS_INFO.whatsapp} target="_blank" rel="noopener noreferrer" className="bg-emerald-600 hover:bg-emerald-500 text-white px-8 py-4 rounded-2xl font-black text-sm uppercase tracking-wider flex items-center shadow-xl">
               <MessageCircle className="mr-2" size={18} /> WhatsApp
             </a>
-            <a href={`tel:${BUSINESS_INFO.phones[0].replace(/\D/g, '')}`} className="bg-gold hover:bg-yellow-600 text-white px-8 py-4 rounded-2xl font-black text-sm uppercase tracking-wider flex items-center shadow-xl">
+            <a href={`tel:+55${BUSINESS_INFO.phones[0].replace(/\D/g, '')}`} className="bg-gold hover:bg-yellow-600 text-white px-8 py-4 rounded-2xl font-black text-sm uppercase tracking-wider flex items-center shadow-xl">
               <Phone className="mr-2" size={18} /> Ligar
             </a>
           </div>

@@ -155,7 +155,7 @@ export const LocationDetail: React.FC = () => {
               <a href={BUSINESS_INFO.whatsapp} target="_blank" rel="noopener noreferrer" className="bg-gold hover:bg-yellow-600 text-white px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-wider shadow-2xl transition-all flex items-center active:scale-95">
                 <MessageCircle className="mr-2" size={18} /> Orçamento
               </a>
-              <a href={`tel:${BUSINESS_INFO.phones[0].replace(/\D/g, '')}`} className="bg-slate-900 border border-white/20 text-white hover:border-gold px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-wider shadow-2xl transition-all flex items-center">
+              <a href={`tel:+55${BUSINESS_INFO.phones[0].replace(/\D/g, '')}`} className="bg-slate-900 border border-white/20 text-white hover:border-gold px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-wider shadow-2xl transition-all flex items-center">
                 <PhoneCall className="mr-2 text-gold" size={18} /> Ligar
               </a>
             </div>

@@ -37,7 +37,7 @@ export const FloatingButtons: React.FC = () => {
       </a>
 
       <a 
-        href={`tel:${BUSINESS_INFO.phones[0].replace(/\D/g, '')}`}
+        href={`tel:+55${BUSINESS_INFO.phones[0].replace(/\D/g, '')}`}
         className="bg-blue-600 text-white p-4 rounded-full shadow-lg hover:bg-blue-700 transition-all flex items-center justify-center scale-100 hover:scale-110"
         aria-label="Ligar"
       >

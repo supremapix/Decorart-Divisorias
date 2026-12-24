@@ -133,7 +133,7 @@ export const DivisoriaLocalLanding: React.FC<LandingProps> = ({ slugKey }) => {
               <MessageCircle size={18} className="mr-2" /> Solicitar Orçamento no WhatsApp
             </a>
             <a 
-              href={`tel:${BUSINESS_INFO.phones[0].replace(/\D/g, '')}`} 
+              href={`tel:+55${BUSINESS_INFO.phones[0].replace(/\D/g, '')}`} 
               className="bg-slate-900 border border-white/20 text-white hover:border-gold px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-wider transition-all flex items-center"
             >
               <PhoneCall size={18} className="mr-2 text-gold" /> Ligar Agora

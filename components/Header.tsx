@@ -49,7 +49,7 @@ export const Header: React.FC = () => {
         {/* Ações de Contato Curte (Shortened buttons) */}
         <div className="hidden lg:flex items-center space-x-4">
           <a 
-            href={`tel:${BUSINESS_INFO.phones[0].replace(/\D/g, '')}`} 
+            href={`tel:+55${BUSINESS_INFO.phones[0].replace(/\D/g, '')}`} 
             className="flex items-center text-slate-200 hover:text-gold font-bold text-xs uppercase tracking-wider px-3 py-2 rounded-xl transition-colors"
           >
             <Phone size={16} className="mr-1.5 text-gold shrink-0" />
@@ -102,7 +102,7 @@ export const Header: React.FC = () => {
 
           <div className="pt-2 flex flex-col space-y-3">
             <a 
-              href={`tel:${BUSINESS_INFO.phones[0].replace(/\D/g, '')}`} 
+              href={`tel:+55${BUSINESS_INFO.phones[0].replace(/\D/g, '')}`} 
               className="flex items-center justify-center text-slate-100 font-black p-4 bg-slate-900 border border-white/10 rounded-2xl text-sm uppercase tracking-wider"
             >
               <Phone size={18} className="mr-2 text-gold" />

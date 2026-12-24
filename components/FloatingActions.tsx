@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { 
   Share2, 
-  Phone, 
   MessageCircle, 
   ChevronUp, 
   Copy, 
@@ -9,7 +8,6 @@ import {
   X, 
   Send
 } from 'lucide-react';
-import { BUSINESS_INFO } from '../constants';
 
 const SHARE_IMAGE_URL = "https://scontent.xx.fbcdn.net/v/t39.105495-1/767560602_1031414302832652_6825547820352328130_n.webp?_nc_ht=scontent.xx.fbcdn.net&_nc_cat=100&_nc_ohc=n3deeDxDq6kQ7kNvwE2GFv6&sdl=0&ccb=14-4&oh=00_AQFEMiWsg3HRKA_vrgldUkBCdwV4RhgC7b-isUJRlTQYLQ&oe=6A7E794F&_nc_sid=a21977";
 
@@ -280,17 +278,8 @@ export const FloatingActions: React.FC = () => {
           </button>
         )}
 
-        {/* Botão Ligar */}
-        <a
-          href={`tel:${BUSINESS_INFO.phones[0].replace(/\D/g, '')}`}
-          className="w-10 h-10 bg-slate-900/90 text-white hover:text-gold rounded-full shadow-lg border border-white/20 hover:border-gold transition-all flex items-center justify-center active:scale-95"
-          aria-label="Ligar Agora"
-          title="Ligar para Decorart"
-        >
-          <Phone size={16} />
-        </a>
 
-        {/* Segundo contato solicitado: mantém o WhatsApp original da Decorart. */}
+        {/* Contatos flutuantes 2 e 3; o contato principal permanece nas seções do site. */}
         <a
           href="https://wa.me/5541996646761?text=Ol%C3%A1!%20Vi%20o%20an%C3%BAncio%20pela%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
           target="_blank"
@@ -314,23 +303,6 @@ export const FloatingActions: React.FC = () => {
           <span className="absolute -top-1 -right-1 rounded-full bg-white text-emerald-900 w-5 h-5 text-xs font-bold flex items-center justify-center" aria-hidden="true">3</span>
         </a>
 
-        {/* Botão WhatsApp Compacto com Ponto Verde Online */}
-        <a
-          href={BUSINESS_INFO.whatsapp}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="relative w-11 h-11 sm:w-12 sm:h-12 bg-emerald-600 hover:bg-emerald-500 text-white rounded-full shadow-xl border-2 border-emerald-400/50 transition-all flex items-center justify-center active:scale-95 group"
-          aria-label="WhatsApp"
-          title="Falar no WhatsApp"
-        >
-          {/* Indicador de Status Online */}
-          <span className="absolute top-0 right-0 flex h-3.5 w-3.5">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-300 opacity-75"></span>
-            <span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-emerald-400 border-2 border-slate-900"></span>
-          </span>
-
-          <MessageCircle size={22} className="transform group-hover:scale-110 transition-transform" />
-        </a>
 
       </div>
     </>

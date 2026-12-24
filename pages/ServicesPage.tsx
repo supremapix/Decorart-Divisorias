@@ -56,6 +56,13 @@ export const ServicesPage: React.FC = () => {
       </section>
 
       <DrywallLandingTeaser />
+      <section aria-label="Serviços da J A J Decorações" className="border-y border-amber-200 bg-amber-50 py-7">
+        <div className="container mx-auto px-4 md:px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div><p className="text-sm font-bold uppercase tracking-wider text-amber-900">Guia de serviços complementares</p><h2 className="text-xl font-black text-slate-900 mt-1">Drywall, gesso e construção a seco da J A J Decorações</h2><p className="text-slate-700 mt-2">Conheça as especialidades anunciadas e fale diretamente com a J A J, responsável pelo orçamento desses serviços.</p></div>
+          <a href="/servicos-jaj-decoracoes" className="inline-flex min-h-12 px-5 py-3 shrink-0 items-center justify-center rounded-xl font-bold bg-slate-950 text-white hover:bg-slate-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600">Ver serviços da J A J →</a>
+        </div>
+      </section>
+
 
       {/* Grid de Serviços */}
       <section className="py-20 md:py-28 bg-slate-50">

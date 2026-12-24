@@ -156,6 +156,38 @@
       "destination": "/_artigos/forro-de-pvc-para-comercio-curitiba.html"
     },
     {
+      "source": "/servicos-jaj-decoracoes",
+      "destination": "/_jaj/central.html"
+    },
+    {
+      "source": "/servicos-jaj-decoracoes/paredes-e-divisorias-drywall",
+      "destination": "/_jaj/paredes-e-divisorias-drywall.html"
+    },
+    {
+      "source": "/servicos-jaj-decoracoes/forros-de-drywall-e-gesso",
+      "destination": "/_jaj/forros-de-drywall-e-gesso.html"
+    },
+    {
+      "source": "/servicos-jaj-decoracoes/sancas-de-gesso-com-led",
+      "destination": "/_jaj/sancas-de-gesso-com-led.html"
+    },
+    {
+      "source": "/servicos-jaj-decoracoes/isolamento-termoacustico",
+      "destination": "/_jaj/isolamento-termoacustico.html"
+    },
+    {
+      "source": "/servicos-jaj-decoracoes/fechamentos-externos-glasroc",
+      "destination": "/_jaj/fechamentos-externos-glasroc.html"
+    },
+    {
+      "source": "/servicos-jaj-decoracoes/tratamento-de-juntas-e-acabamento",
+      "destination": "/_jaj/tratamento-de-juntas-e-acabamento.html"
+    },
+    {
+      "source": "/servicos-jaj-decoracoes/construcao-light-steel-frame",
+      "destination": "/_jaj/construcao-light-steel-frame.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

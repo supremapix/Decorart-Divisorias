@@ -105,6 +105,9 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <a href="/servicos-jaj-decoracoes" className="hover:text-gold flex items-center transition-colors"><ArrowRight size={14} className="mr-2 text-gold" /> Serviços da J A J</a>
+              </li>
+              <li>
                 <Link to="/artigos" className="hover:text-gold flex items-center transition-colors">
                   <ArrowRight size={14} className="mr-2 text-gold" /> Artigos
                 </Link>

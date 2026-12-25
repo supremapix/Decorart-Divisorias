@@ -190,6 +190,14 @@
     {
       "source": "/(.*)",
       "destination": "/index.html"
+    },
+    {
+      "source": "/artigos/divisoria-para-escritorio-de-advocacia-curitiba",
+      "destination": "/_artigos/divisoria-para-escritorio-de-advocacia-curitiba.html"
+    },
+    {
+      "source": "/artigos/divisoria-com-vidro-para-escritorio-curitiba",
+      "destination": "/_artigos/divisoria-com-vidro-para-escritorio-curitiba.html"
     }
   ]
 }

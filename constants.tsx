@@ -1118,6 +1118,150 @@ Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. A Dec
       resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
     }
     ]
+  },
+  {
+    slug: "divisoria-para-escritorio-de-advocacia-curitiba",
+    titulo: "Divisória para Escritório de Advocacia e Contabilidade em Curitiba: Privacidade de Verdade",
+    resumo: "Salas de atendimento com sigilo, reunião, baias e arquivo em escritórios de advocacia e contabilidade em Curitiba, com divisórias de Eucatex e drywall acústico.",
+    conteudo: `Atendimento de cliente que não pode vazar para a sala ao lado, reunião de sócios, arquivo de processos e documentos, equipe trabalhando em baias abertas: escritórios de advocacia e de contabilidade em Curitiba vivem de confidencialidade — e o leiaute do escritório precisa acompanhar isso. A boa notícia é que dá para criar salas reservadas e organizar o atendimento sem obra pesada, com os sistemas que a Decorart Divisórias instala todos os dias.
+
+A Decorart fornece e instala divisórias de Eucatex, drywall e forros modulares em Curitiba e na Região Metropolitana, com mais de 15 anos de tradição atendendo escritórios, clínicas e comércios. Este guia mostra como planejar a divisão de um escritório onde a privacidade é parte do serviço.
+
+### 1. Onde as divisórias entram no escritório de advocacia e contabilidade
+
+Os usos mais pedidos por escritórios profissionais são:
+
+- **Sala de atendimento reservada:** onde o cliente conta o caso ou abre os números da empresa; pede porta completa e o melhor isolamento de som do conjunto.
+- **Sala de reunião e de sócios:** negociações, audiências por vídeo e decisões internas longe da circulação.
+- **Baias e estações de trabalho:** a equipe ganha organização e foco sem fechar totalmente o ambiente.
+- **Recepção, arquivo e apoio:** recepção separada das salas, espaço para arquivo e documentos e áreas de apoio fora da vista do cliente.
+
+### 2. Eucatex ou drywall: o que decide é o sigilo
+
+A divisória de Eucatex é modular, pré-acabada de fábrica, monta rápido e pode ser desmontada e reaproveitada quando o escritório muda de sala ou cresce. Para recepção, baias, arquivo e salas administrativas, ela costuma resolver com montagem limpa: em média, um ambiente comercial de 100m² pode ter suas divisórias instaladas em apenas 2 a 3 dias úteis.
+
+O drywall é fixo, tem acabamento idêntico ao de alvenaria e permite isolamento termoacústico com lã mineral. É o sistema indicado onde a conversa não pode sair da sala: atendimento ao cliente, sala de reunião e sala dos sócios.
+
+Na prática, os escritórios combinam os dois: drywall acústico nas salas de sigilo e Eucatex nas divisões que podem mudar com o crescimento da equipe.
+
+### 3. Porta, visor e forro no escritório profissional
+
+- **Porta completa combinando com os painéis:** informe no projeto se a sala precisa de fechadura — em salas de atendimento e arquivo, ela costuma fazer parte da especificação.
+- **Visor de vidro:** na recepção e nas salas de reunião, o visor simples, duplo ou temperado mantém a luz natural e a sensação de amplitude sem abrir mão da divisão; onde o sigilo visual é total, o painel vai fechado.
+- **Forro modular:** esconde fiação e dutos, recebe a iluminação das salas e ajuda no conforto acústico — ponto importante, porque o som não deve passar por cima da divisória pelo entreforro compartilhado.
+
+### 4. Instalação sem parar o atendimento
+
+A montagem das divisórias modulares é limpa e rápida, sem a poeira e o entulho de uma obra tradicional. Escritórios costumam agendar a instalação para o fim de semana ou para horários fora do atendimento, e a visita técnica gratuita em Curitiba define medidas, materiais e o melhor momento de executar.
+
+### O que informar para orçar o seu escritório
+
+Envie pelo WhatsApp as medidas do espaço, fotos do ambiente e informe: quantas salas você precisa criar, quais pedem isolamento de som, se haverá visores, se as portas precisam de fechadura e se o forro entra no projeto. Com isso, a equipe devolve o orçamento em poucas horas.
+
+### Como pedir o orçamento
+
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. A visita técnica em Curitiba é gratuita. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+    data: "25/12/2026",
+    dataISO: "2026-12-25",
+    imagem: "/assets/img/blog/divisoria-para-escritorio-de-advocacia-curitiba.svg",
+    imagemAlt: "Escritório profissional em Curitiba com sala de atendimento reservada em divisória e porta completa, com telefone e endereço da Decorart Divisórias no rodapé da imagem",
+    tempoLeitura: "5 min de leitura",
+    categoria: "Divisórias para Escritórios",
+    faq: [
+    {
+      pergunta: "Qual divisória usar na sala de atendimento ao cliente?",
+      resposta: "Onde a conversa não pode sair da sala, o indicado é o drywall com isolamento termoacústico em lã mineral e porta completa. Nas demais divisões do escritório, a divisória de Eucatex costuma resolver com montagem limpa e reaproveitamento futuro."
+    },
+    {
+      pergunta: "Dá para ter sala reservada sem fechar todo o escritório?",
+      resposta: "Sim. O projeto combina sistemas: drywall acústico nas salas de sigilo, Eucatex nas baias, recepção e arquivo, e visor de vidro onde a luz natural precisa circular."
+    },
+    {
+      pergunta: "Preciso parar o atendimento durante a instalação?",
+      resposta: "A montagem das divisórias modulares é limpa e rápida, sem poeira e entulho de obra tradicional. Escritórios costumam agendar para o fim de semana ou fora do horário de atendimento."
+    },
+    {
+      pergunta: "A porta da sala de atendimento pode ter fechadura?",
+      resposta: "Pode. Informe no projeto quais salas precisam de fechadura — atendimento e arquivo são os casos mais comuns — porque isso entra na especificação da porta completa."
+    },
+    {
+      pergunta: "Qual é a garantia da instalação?",
+      resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
+    }
+    ]
+  },
+  {
+    slug: "divisoria-com-vidro-para-escritorio-curitiba",
+    titulo: "Divisória com Vidro para Escritório em Curitiba: Luz Natural e Presença",
+    resumo: "Divisórias com visor de vidro simples, duplo ou temperado em escritórios em Curitiba: onde o vidro entra, onde o painel fechado é melhor e como orçar.",
+    conteudo: `Recepção que recebe bem, sala de diretoria com presença, ambiente claro mesmo longe da janela: em Curitiba, a divisória com vidro virou a escolha de escritórios que querem dividir o espaço sem escurecer nem encolher o ambiente. Este guia explica onde o vidro entra no projeto, quais são as opções de visor e como combinar vidro, painel fechado e drywall na mesma obra.
+
+A Decorart Divisórias fornece e instala divisórias de Eucatex com quadros e visores de vidro, drywall e forros modulares em Curitiba e na Região Metropolitana, com mais de 15 anos de tradição atendendo escritórios, clínicas, comércios e empresas.
+
+### 1. Por que dividir com vidro
+
+Fechar salas com painéis totalmente opacos resolve a divisão, mas pode deixar o miolo do escritório escuro e com sensação de corredor. O vidro entra para equilibrar:
+
+- **Luz natural circulando:** salas internas continuam recebendo a claridade das janelas da fachada.
+- **Sensação de amplitude:** recepção e circulação enxergam as salas sem perder a separação física.
+- **Presença na recepção e na diretoria:** o conjunto vidro + painel passa a imagem organizada que o cliente vê ao chegar.
+- **Visão de controle:** gestores acompanham a operação sem precisar abrir a porta a todo momento.
+
+### 2. Visor simples, duplo ou temperado
+
+Nos projetos da Decorart, os quadros com visores aparecem em três configurações:
+
+- **Visor simples:** uma folha de vidro no quadro da divisória; atende bem salas internas e divisões administrativas.
+- **Visor duplo:** duas folhas, opção que ajuda no conjunto acústico da sala quando combinada ao restante do projeto.
+- **Vidro temperado:** a opção de segurança para áreas de maior circulação, recepções e salas com mais movimento de pessoas.
+
+A escolha sai da visita técnica gratuita em Curitiba, que avalia circulação, uso da sala e o nível de privacidade de cada ambiente.
+
+### 3. Vidro não é tudo: onde o painel fechado e o drywall entram
+
+Nem toda sala pede vidro. Sala de atendimento confidencial, arquivo e ambientes de negociação costumam ir de painel fechado ou de drywall com isolamento termoacústico em lã mineral — o vidro, nesses casos, fica restrito a uma faixa alta ou sai do projeto. Já recepção, diretoria e salas de reunião de uso geral são as candidatas naturais ao visor amplo.
+
+O forro modular completa o conjunto: esconde fiação e dutos, recebe a iluminação e evita que o som passe por cima da divisória pelo entreforro compartilhado.
+
+### 4. Montagem limpa, sem obra pesada
+
+As divisórias modulares de Eucatex são pré-acabadas de fábrica e de montagem limpa e rápida: em média, um ambiente comercial de 100m² pode ter suas divisórias instaladas em apenas 2 a 3 dias úteis, sem a poeira e o entulho de uma obra tradicional — e, se o escritório mudar de sala, o conjunto pode ser desmontado e reaproveitado.
+
+### O que informar para orçar a sua divisória com vidro
+
+Envie pelo WhatsApp as medidas do espaço, fotos do ambiente e informe: quantas salas você precisa criar, em quais o vidro entra, se alguma sala pede sigilo total, se as portas precisam de fechadura e se o forro entra no projeto. Com isso, a equipe devolve o orçamento em poucas horas.
+
+### Como pedir o orçamento
+
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. A Decorart atende Curitiba e a Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — com garantia de 5 anos em todas as instalações, cobrindo alinhamento, estrutura e materiais.`,
+    data: "25/12/2026",
+    dataISO: "2026-12-25",
+    imagem: "/assets/img/blog/divisoria-com-vidro-para-escritorio-curitiba.svg",
+    imagemAlt: "Escritório em Curitiba dividido com divisórias com visores de vidro e luz natural, com telefone e endereço da Decorart Divisórias no rodapé da imagem",
+    tempoLeitura: "5 min de leitura",
+    categoria: "Divisórias para Escritórios",
+    faq: [
+    {
+      pergunta: "Quais são as opções de vidro nas divisórias da Decorart?",
+      resposta: "Os quadros com visores aparecem em visor simples, visor duplo e vidro temperado. O temperado é a opção de segurança para áreas de maior circulação e recepções."
+    },
+    {
+      pergunta: "Divisória com vidro mantém a privacidade da sala?",
+      resposta: "O vidro mantém a separação física e a luz circulando, mas o sigilo visual é menor. Salas de atendimento confidencial costumam ir de painel fechado ou drywall acústico, com o vidro restrito ou fora do projeto."
+    },
+    {
+      pergunta: "O vidro ajuda na acústica da sala de reunião?",
+      resposta: "O visor duplo ajuda no conjunto acústico quando combinado ao restante do projeto, incluindo porta completa e forro que impeça o som de passar pelo entreforro. A indicação final sai da visita técnica."
+    },
+    {
+      pergunta: "Dá para reaproveitar a divisória com vidro se o escritório mudar?",
+      resposta: "As divisórias modulares de Eucatex podem ser desmontadas e reaproveitadas em caso de mudança de layout ou de sala, o que inclui os quadros com visores do conjunto."
+    },
+    {
+      pergunta: "Qual é a garantia da instalação?",
+      resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
+    }
+    ]
   }
 ];
 

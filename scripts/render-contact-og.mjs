@@ -12,7 +12,7 @@ const logo = template.match(/<image href="(data:image\/png;base64,[^"]+)" x="40"
 if (!logo) throw new Error('Missing original brand asset');
 const blog = 'dist/assets/img/blog';
 const files = ['dist/og-decorart.jpg', ...readdirSync(blog).filter(name => name.endsWith('-og.jpg')).map(name => join(blog, name))];
-if (files.length !== 13) throw new Error('Unexpected OG image inventory');
+if (files.length !== 15) throw new Error('Unexpected OG image inventory');
 
 for (const path of files) {
   // Reuse the old artwork only as the upper visual; the previous footer

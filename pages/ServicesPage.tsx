@@ -31,21 +31,21 @@ export const ServicesPage: React.FC = () => {
 
         <div className="container mx-auto px-4 md:px-6 relative z-10 text-center max-w-4xl">
           <motion.span 
-            initial={{ opacity: 0, y: 15 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             className="text-gold font-black uppercase tracking-widest text-xs mb-3 block"
           >
             Linha Completa de Divisórias
           </motion.span>
           <motion.h1 
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             className="text-3xl md:text-5xl font-black mb-6 text-white uppercase tracking-tight"
           >
             Soluções Profissionais em Divisórias
           </motion.h1>
           <motion.p 
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.15 }}
             className="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed"
@@ -56,6 +56,15 @@ export const ServicesPage: React.FC = () => {
       </section>
 
       <DrywallLandingTeaser />
+      <section className="container mx-auto px-5 py-8">
+        <h2 className="text-2xl font-bold text-blue-950 mb-4">Guias técnicos de preço e escolha</h2>
+        <ul className="grid md:grid-cols-3 gap-4 text-blue-900 underline font-semibold">
+          <li><Link to="/artigos/drywall-preco-m2-instalado-curitiba">Preço do drywall instalado por m²</Link></li>
+          <li><Link to="/artigos/forro-mineral-removivel-curitiba">Forro mineral removível: instalação e manutenção</Link></li>
+          <li><Link to="/artigos/isolamento-acustico-residencial-drywall-curitiba">Isolamento acústico residencial</Link></li>
+        </ul>
+      </section>
+
       <section aria-label="Serviços da J A J Decorações" className="border-y border-amber-200 bg-amber-50 py-7">
         <div className="container mx-auto px-4 md:px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div><p className="text-sm font-bold uppercase tracking-wider text-amber-900">Guia de serviços complementares</p><h2 className="text-xl font-black text-slate-900 mt-1">Drywall, gesso e construção a seco da J A J Decorações</h2><p className="text-slate-700 mt-2">Conheça as especialidades anunciadas e fale diretamente com a J A J, responsável pelo orçamento desses serviços.</p></div>
@@ -71,7 +80,7 @@ export const ServicesPage: React.FC = () => {
             {SERVICES.map((service, idx) => (
               <motion.div 
                 key={idx}
-                initial={{ opacity: 0, y: 25 }}
+                initial={false}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.1 }}

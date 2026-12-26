@@ -18,6 +18,7 @@ export const ArticleDetail: React.FC = () => {
   const canonicalOrigin = 'https://www.decorartdivisorias.com.br';
   const currentCanonical = `${canonicalOrigin}/artigos/${article.slug}`;
   const isSanca = article.slug === 'historia-do-gesso-e-das-sancas';
+  const isNewPhoto = article.imagem.endsWith('.jpg');
   const imageUrl = new URL(article.imagem, canonicalOrigin).href;
   const ogImageUrl = article.imagem.endsWith('.svg')
     ? new URL(article.imagem.replace(/\.svg$/, '-og.jpg'), canonicalOrigin).href
@@ -30,7 +31,7 @@ export const ArticleDetail: React.FC = () => {
         description={article.resumo}
         canonical={currentCanonical}
         image={ogImageUrl}
-        imageDimensions={article.imagemAlt ? {width: 1200, height: isSanca ? 675 : (article.imagem.endsWith('.svg') ? 630 : 800), mimeType: isSanca ? 'image/webp' : (article.imagem.endsWith('.svg') ? 'image/jpeg' : 'image/png')} : undefined}
+        imageDimensions={article.imagemAlt ? {width: 1200, height: isSanca ? 675 : (article.imagem.endsWith('.svg') ? 630 : 800), mimeType: isSanca ? 'image/webp' : (article.imagem.endsWith('.svg') || isNewPhoto ? 'image/jpeg' : 'image/png')} : undefined}
         type="article"
         jsonLd={{
           "@context": "https://schema.org",
@@ -115,7 +116,7 @@ export const ArticleDetail: React.FC = () => {
           <div className="grid grid-cols-1 gap-12">
             
             <div className="space-y-8">
-              <div className={`rounded-3xl overflow-hidden shadow-2xl bg-gray-100 ${isSanca ? 'aspect-video' : (article.imagem.endsWith('.svg') ? 'aspect-[4/3]' : 'h-80')}`}>
+              <div className={`rounded-3xl overflow-hidden shadow-2xl bg-gray-100 ${isSanca ? 'aspect-video' : (isNewPhoto ? 'aspect-[3/2]' : article.imagem.endsWith('.svg') ? 'aspect-[4/3]' : 'h-80')}`}>
                 {isSanca ? <img src={article.imagem} alt={article.imagemAlt} width={1200} height={675} className="w-full h-full object-cover" /> : <SafeImage 
                   src={article.imagem} 
                   alt={article.imagemAlt ?? article.titulo} 
@@ -123,7 +124,7 @@ export const ArticleDetail: React.FC = () => {
                 />}
               </div>
 
-              {article.imagemAlt && <p className="text-sm text-slate-600">{article.imagem.endsWith('.svg') ? 'Imagem ilustrativa.' : 'Imagem ilustrativa gerada por IA.'}</p>}
+              {article.imagemAlt && <p className="text-sm text-slate-600">{article.imagem.endsWith('.svg') ? 'Imagem ilustrativa.' : 'Imagem ilustrativa gerada por IA; não representa obra executada.'}</p>}
               {isSanca && <><p className="text-lg font-semibold text-blue-950">{article.resumo}</p><SancaTimeline /></>}
               <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-6">
                 {article.conteudo.split('\n\n').map((block, idx) => {

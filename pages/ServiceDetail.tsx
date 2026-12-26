@@ -17,7 +17,7 @@ export const ServiceDetail: React.FC = () => {
     return <Navigate to="/servicos" replace />;
   }
 
-  const dynamicTitle = `${service.titulo} em Curitiba: Preço e Instalação | Decorart`;
+  const dynamicTitle = `${service.titulo.includes('Curitiba') ? service.titulo : service.titulo + ' em Curitiba'}: Preço e Instalação | Decorart`;
   const cleanDescription = service.descricaoDetalhada.replace(/\n/g, ' ').trim();
   const metaDescription = cleanDescription.length > 155 
     ? `${cleanDescription.substring(0, 155)}...` 

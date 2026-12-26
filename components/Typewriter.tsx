@@ -1,42 +1,25 @@
-
-import React, { useState, useEffect } from 'react';
-
+import React, {useEffect,useState} from 'react';
 const words = [
-  "Divisórias em Curitiba | Eucatex e Drywall",
-  "Especialista em Divisórias para Escritórios",
-  "Divisórias Comerciais e Corporativas",
-  "Divisórias de Eucatex com Instalação Rápida",
-  "Orçamento de Divisórias Direto de Fábrica!"
+  'Especialista em divisórias para escritórios',
+  'Divisórias comerciais e corporativas',
+  'Instalação de divisórias de Eucatex'
 ];
-
 export const Typewriter: React.FC = () => {
-  const [index, setIndex] = useState(0);
-  const [subIndex, setSubIndex] = useState(0);
-  const [reverse, setReverse] = useState(false);
-
-  useEffect(() => {
-    if (subIndex === words[index].length + 1 && !reverse) {
-      setTimeout(() => setReverse(true), 2500);
-      return;
-    }
-
-    if (subIndex === 0 && reverse) {
-      setReverse(false);
-      setIndex((prev) => (prev + 1) % words.length);
-      return;
-    }
-
-    const timeout = setTimeout(() => {
-      setSubIndex((prev) => prev + (reverse ? -1 : 1));
-    }, reverse ? 40 : 80);
-
-    return () => clearTimeout(timeout);
-  }, [subIndex, index, reverse]);
-
-  return (
-    <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight min-h-[160px] md:min-h-[200px] uppercase tracking-tighter">
-      {`${words[index].substring(0, subIndex)}`}
-      <span className="inline-block w-2 md:w-4 h-10 md:h-16 bg-gold ml-2 align-middle animate-pulse"></span>
-    </h1>
-  );
+  const [index,setIndex]=useState(0);
+  const [letters,setLetters]=useState(words[0].length);
+  const [reverse,setReverse]=useState(false);
+  useEffect(()=>{
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const word=words[index];
+    const timer=window.setTimeout(()=>{
+      if(!reverse && letters>=word.length){setReverse(true);return;}
+      if(reverse && letters<=0){setIndex((index+1)%words.length);setReverse(false);return;}
+      setLetters(current=>current+(reverse?-1:1));
+    },!reverse && letters>=word.length?2500:reverse?40:80);
+    return ()=>window.clearTimeout(timer);
+  },[index,letters,reverse]);
+  return <div>
+    <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight uppercase tracking-tighter">Divisórias em Curitiba | Eucatex e Drywall</h1>
+    <div aria-hidden="true" className="mt-3 min-h-[3.5rem] text-base sm:text-lg font-semibold text-amber-200">{words[index].substring(0,letters)}<span className="ml-1 motion-safe:animate-pulse">▍</span></div>
+  </div>;
 };

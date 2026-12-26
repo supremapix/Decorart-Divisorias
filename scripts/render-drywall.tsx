@@ -66,3 +66,37 @@ for (const {path,file,article} of articleRoutes) {
 }
 console.log('Validated and prerendered ' + articleRoutes.length + ' Decorart blog routes');
 
+
+// Existing public pages previously returned only the Vite shell and the homepage canonical.
+// Render the same React route components server-side, with no new independent templates.
+import { Home } from '../pages/Home';
+import { DivisoriaLocalLanding } from '../pages/DivisoriaLocalLanding';
+import { ServiceDetail } from '../pages/ServiceDetail';
+import { ServicesPage } from '../pages/ServicesPage';
+import { LocationsList } from '../pages/LocationsList';
+import { LocationDetail } from '../pages/LocationDetail';
+import { BAIRROS, CIDADES, SERVICES } from '../constants';
+import { publishedLocalSlugs } from '../content/local-guides';
+const localLandingKeys = ['curitiba','eucatex-curitiba','escritorio-curitiba','comerciais-curitiba','sao-jose-dos-pinhais'] as const;
+const commercialRoutes = [
+  {path:'/',file:'index.html', element:<Home/>},
+  ...localLandingKeys.map(slug=>({path:'/divisorias-'+slug,file:'_public/divisorias-'+slug+'.html',element:<DivisoriaLocalLanding slugKey={slug}/> })),
+  {path:'/servicos',file:'_public/servicos.html',element:<ServicesPage/>},
+  ...SERVICES.map(service=>({path:'/servicos/'+service.slug,file:'_public/servicos-'+service.slug+'.html',element:<Routes><Route path="/servicos/:slug" element={<ServiceDetail/>}/></Routes>})),
+  {path:'/bairros',file:'_public/bairros.html',element:<LocationsList title="Divisórias em Bairros de Curitiba" items={BAIRROS} type="bairros"/>},
+  {path:'/cidades',file:'_public/cidades.html',element:<LocationsList title="Divisórias em Cidades da RMC" items={CIDADES} type="cidades"/>},
+  ...publishedLocalSlugs.map(slug=>({path:'/local/'+slug,file:'_public/local-'+slug+'.html',element:<Routes><Route path="/local/:slug" element={<LocationDetail/>}/></Routes>}))
+];
+if(new Set(commercialRoutes.map(route=>route.path)).size!==commercialRoutes.length) throw new Error('Duplicate commercial routes');
+mkdirSync('dist/_public',{recursive:true});
+for(const route of commercialRoutes){
+  const context={} as {helmet:HelmetServerState};
+  const body=renderToStaticMarkup(<HelmetProvider context={context}><StaticRouter location={route.path}><div className="flex flex-col min-h-screen"><Header/><main className="flex-grow">{route.element}</main><Footer/></div></StaticRouter></HelmetProvider>);
+  const head=[context.helmet.title,context.helmet.meta,context.helmet.link,context.helmet.script].map(item=>item.toString()).join('\n');
+  const canonical='https://www.decorartdivisorias.com.br'+route.path;
+  if(!head.includes('href="'+canonical+'"') || !sitemap.includes('<loc>'+canonical+'</loc>') || (body.match(/<h1(?:>| )/g)||[]).length!==1 || (route.path!=='/'&&!rewriteRules.some(r=>r.source===route.path&&r.destination==='/'+route.file))) throw new Error('Commercial route SEO mismatch: '+route.path);
+  if(route.path.startsWith('/local/') && !body.includes('Imagem ilustrativa gerada por IA')) throw new Error('Local guide missing disclosure: '+route.path);
+  const html=htmlShell.replace('</head>',head+'\n</head>').replace('<div id="root"></div>',()=>'<div id="root">'+body+'</div>');
+  writeFileSync('dist/'+route.file,html,'utf8');
+}
+console.log('Validated and prerendered '+commercialRoutes.length+' Decorart commercial and regional routes');

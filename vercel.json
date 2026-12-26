@@ -4,6 +4,36 @@
       "source": "/index.html",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/local/água-verde",
+      "destination": "/local/agua-verde",
+      "permanent": true
+    },
+    {
+      "source": "/local/rebouças",
+      "destination": "/local/reboucas",
+      "permanent": true
+    },
+    {
+      "source": "/local/são-josé-dos-pinhais",
+      "destination": "/local/sao-jose-dos-pinhais",
+      "permanent": true
+    },
+    {
+      "source": "/local/araucária",
+      "destination": "/local/araucaria",
+      "permanent": true
+    },
+    {
+      "source": "/local/boqueirão",
+      "destination": "/local/boqueirao",
+      "permanent": true
+    },
+    {
+      "source": "/local/almirante-tamandaré",
+      "destination": "/local/almirante-tamandare",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -194,6 +224,158 @@
     {
       "source": "/artigos/divisoria-com-vidro-para-escritorio-curitiba",
       "destination": "/_artigos/divisoria-com-vidro-para-escritorio-curitiba.html"
+    },
+    {
+      "source": "/artigos/drywall-preco-m2-instalado-curitiba",
+      "destination": "/_artigos/drywall-preco-m2-instalado-curitiba.html"
+    },
+    {
+      "source": "/artigos/forro-mineral-removivel-curitiba",
+      "destination": "/_artigos/forro-mineral-removivel-curitiba.html"
+    },
+    {
+      "source": "/artigos/isolamento-acustico-residencial-drywall-curitiba",
+      "destination": "/_artigos/isolamento-acustico-residencial-drywall-curitiba.html"
+    },
+    {
+      "source": "/divisorias-curitiba",
+      "destination": "/_public/divisorias-curitiba.html"
+    },
+    {
+      "source": "/divisorias-eucatex-curitiba",
+      "destination": "/_public/divisorias-eucatex-curitiba.html"
+    },
+    {
+      "source": "/divisorias-escritorio-curitiba",
+      "destination": "/_public/divisorias-escritorio-curitiba.html"
+    },
+    {
+      "source": "/divisorias-comerciais-curitiba",
+      "destination": "/_public/divisorias-comerciais-curitiba.html"
+    },
+    {
+      "source": "/divisorias-sao-jose-dos-pinhais",
+      "destination": "/_public/divisorias-sao-jose-dos-pinhais.html"
+    },
+    {
+      "source": "/servicos",
+      "destination": "/_public/servicos.html"
+    },
+    {
+      "source": "/bairros",
+      "destination": "/_public/bairros.html"
+    },
+    {
+      "source": "/cidades",
+      "destination": "/_public/cidades.html"
+    },
+    {
+      "source": "/servicos/divisorias-eucatex",
+      "destination": "/_public/servicos-divisorias-eucatex.html"
+    },
+    {
+      "source": "/servicos/divisorias-escritorio",
+      "destination": "/_public/servicos-divisorias-escritorio.html"
+    },
+    {
+      "source": "/servicos/divisorias-comerciais",
+      "destination": "/_public/servicos-divisorias-comerciais.html"
+    },
+    {
+      "source": "/servicos/drywall-profissional",
+      "destination": "/_public/servicos-drywall-profissional.html"
+    },
+    {
+      "source": "/servicos/forro-modular-pvc",
+      "destination": "/_public/servicos-forro-modular-pvc.html"
+    },
+    {
+      "source": "/servicos/sanca-de-gesso",
+      "destination": "/_public/servicos-sanca-de-gesso.html"
+    },
+    {
+      "source": "/local/batel",
+      "destination": "/_public/local-batel.html"
+    },
+    {
+      "source": "/local/centro",
+      "destination": "/_public/local-centro.html"
+    },
+    {
+      "source": "/local/reboucas",
+      "destination": "/_public/local-reboucas.html"
+    },
+    {
+      "source": "/local/agua-verde",
+      "destination": "/_public/local-agua-verde.html"
+    },
+    {
+      "source": "/local/portao",
+      "destination": "/_public/local-portao.html"
+    },
+    {
+      "source": "/local/cajuru",
+      "destination": "/_public/local-cajuru.html"
+    },
+    {
+      "source": "/local/boqueirao",
+      "destination": "/_public/local-boqueirao.html"
+    },
+    {
+      "source": "/local/xaxim",
+      "destination": "/_public/local-xaxim.html"
+    },
+    {
+      "source": "/local/pinheirinho",
+      "destination": "/_public/local-pinheirinho.html"
+    },
+    {
+      "source": "/local/capao-raso",
+      "destination": "/_public/local-capao-raso.html"
+    },
+    {
+      "source": "/local/cic",
+      "destination": "/_public/local-cic.html"
+    },
+    {
+      "source": "/local/bigorrilho",
+      "destination": "/_public/local-bigorrilho.html"
+    },
+    {
+      "source": "/local/cabral",
+      "destination": "/_public/local-cabral.html"
+    },
+    {
+      "source": "/local/sao-jose-dos-pinhais",
+      "destination": "/_public/local-sao-jose-dos-pinhais.html"
+    },
+    {
+      "source": "/local/pinhais",
+      "destination": "/_public/local-pinhais.html"
+    },
+    {
+      "source": "/local/colombo",
+      "destination": "/_public/local-colombo.html"
+    },
+    {
+      "source": "/local/araucaria",
+      "destination": "/_public/local-araucaria.html"
+    },
+    {
+      "source": "/local/fazenda-rio-grande",
+      "destination": "/_public/local-fazenda-rio-grande.html"
+    },
+    {
+      "source": "/local/piraquara",
+      "destination": "/_public/local-piraquara.html"
+    },
+    {
+      "source": "/local/campo-largo",
+      "destination": "/_public/local-campo-largo.html"
+    },
+    {
+      "source": "/local/almirante-tamandare",
+      "destination": "/_public/local-almirante-tamandare.html"
     },
     {
       "source": "/(.*)",

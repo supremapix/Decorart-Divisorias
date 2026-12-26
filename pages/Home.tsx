@@ -44,7 +44,7 @@ export const Home: React.FC = () => {
               "@id": `${BUSINESS_INFO.domain}/#organization`,
               "name": "Decorart Divisórias",
               "url": BUSINESS_INFO.domain,
-              "logo": `${BUSINESS_INFO.domain}/logo.png`,
+              "logo": `${BUSINESS_INFO.domain}/logo192.png`,
               "image": HERO_SLIDER_IMAGES[0],
               "telephone": BUSINESS_INFO.phones[0],
               "email": BUSINESS_INFO.email,
@@ -99,7 +99,7 @@ export const Home: React.FC = () => {
           <AnimatePresence mode="wait">
             <motion.div
               key={currentSlide}
-              initial={{ opacity: 0, scale: 1.03 }}
+              initial={false}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 1.0, ease: "easeInOut" }}
@@ -135,7 +135,7 @@ export const Home: React.FC = () => {
         {/* Conteúdo Limpo, Mínimo e Elegante da Hero */}
         <div className="container mx-auto px-4 md:px-6 relative z-20 py-16 text-center max-w-3xl">
           <motion.div 
-            initial={{ opacity: 0, y: 20 }} 
+            initial={false}
             animate={{ opacity: 1, y: 0 }} 
             transition={{ duration: 0.8 }}
             className="bg-slate-950/70 backdrop-blur-md p-8 sm:p-10 rounded-3xl border border-gold/30 shadow-2xl"

@@ -1,4 +1,5 @@
 import React from 'react';
+import { NEW_ARTICLES } from './content/seo-articles';
 import { Service, FAQItem, Project, Article } from './types';
 import { Box, Zap, DollarSign, Truck, CheckCircle, Building2 } from 'lucide-react';
 
@@ -8,7 +9,7 @@ export const BUSINESS_INFO = {
   whatsapp: "https://wa.me/5541999267150?text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20*Google%20e%20gostaria%20de%20or%C3%A7amento%20de%20Divis%C3%B3rias%3A*",
   email: "contato@decorartdivisorias.com.br",
   address: "Av. Doutor Gastão Vidigal, 2950 - Capão Raso, Curitiba/PR",
-  domain: "https://decorartdivisorias.com.br"
+  domain: "https://www.decorartdivisorias.com.br"
 };
 
 export const SERVICES: Service[] = [
@@ -69,6 +70,7 @@ export const SERVICES: Service[] = [
 ];
 
 export const ARTICLES: Article[] = [
+  ...NEW_ARTICLES,
 {
   "slug": "historia-do-gesso-e-das-sancas",
   "titulo": "A história das sancas: dos tetos ornamentados à luz indireta",

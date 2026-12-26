@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { EnhancedSEO } from '../components/EnhancedSEO';
 import { ContactForm } from '../components/ContactForm';
@@ -290,6 +291,15 @@ export const DivisoriaLocalLanding: React.FC<LandingProps> = ({ slugKey }) => {
             WhatsApp
           </a>
         </div>
+      </section>
+      <section className="container mx-auto px-5 py-10">
+        <h2 className="text-2xl font-bold text-blue-950 mb-4">Planeje seu orçamento de divisórias</h2>
+        <p className="mb-4">Compare material, acabamento, montagem e facilidade de manutenção antes de decidir.</p>
+        <ul className="grid md:grid-cols-3 gap-4 text-blue-900 underline font-semibold">
+          <li><Link to="/artigos/drywall-preco-m2-instalado-curitiba">Como calcular preço do drywall por m²</Link></li>
+          <li><Link to="/artigos/quanto-custa-instalar-divisorias-curitiba">Quanto custa instalar divisórias</Link></li>
+          <li><Link to="/artigos/forro-mineral-removivel-curitiba">Forro removível: o que definir no orçamento</Link></li>
+        </ul>
       </section>
     </div>
   );

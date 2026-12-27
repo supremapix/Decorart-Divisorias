@@ -34,6 +34,96 @@
       "source": "/local/almirante-tamandaré",
       "destination": "/local/almirante-tamandare",
       "permanent": true
+    },
+    {
+      "source": "/local/portão",
+      "destination": "/local/portao",
+      "permanent": true
+    },
+    {
+      "source": "/local/capão-raso",
+      "destination": "/local/capao-raso",
+      "permanent": true
+    },
+    {
+      "source": "/local/juvevê",
+      "destination": "/local/juveve",
+      "permanent": true
+    },
+    {
+      "source": "/local/guaíra",
+      "destination": "/local/guaira",
+      "permanent": true
+    },
+    {
+      "source": "/local/tarumã",
+      "destination": "/local/taruma",
+      "permanent": true
+    },
+    {
+      "source": "/local/jardim-botânico",
+      "destination": "/local/jardim-botanico",
+      "permanent": true
+    },
+    {
+      "source": "/local/jardim-das-américas",
+      "destination": "/local/jardim-das-americas",
+      "permanent": true
+    },
+    {
+      "source": "/local/mercês",
+      "destination": "/local/merces",
+      "permanent": true
+    },
+    {
+      "source": "/local/são-francisco",
+      "destination": "/local/sao-francisco",
+      "permanent": true
+    },
+    {
+      "source": "/local/centro-cívico",
+      "destination": "/local/centro-civico",
+      "permanent": true
+    },
+    {
+      "source": "/local/ahú",
+      "destination": "/local/ahu",
+      "permanent": true
+    },
+    {
+      "source": "/local/alto-da-glória",
+      "destination": "/local/alto-da-gloria",
+      "permanent": true
+    },
+    {
+      "source": "/local/seminário",
+      "destination": "/local/seminario",
+      "permanent": true
+    },
+    {
+      "source": "/local/santa-quitéria",
+      "destination": "/local/santa-quiteria",
+      "permanent": true
+    },
+    {
+      "source": "/local/sítio-cercado",
+      "destination": "/local/sitio-cercado",
+      "permanent": true
+    },
+    {
+      "source": "/local/alto-boqueirão",
+      "destination": "/local/alto-boqueirao",
+      "permanent": true
+    },
+    {
+      "source": "/local/santa-cândida",
+      "destination": "/local/santa-candida",
+      "permanent": true
+    },
+    {
+      "source": "/local/curitiba",
+      "destination": "/divisorias-curitiba",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -378,7 +468,171 @@
       "destination": "/_public/local-almirante-tamandare.html"
     },
     {
-      "source": "/(.*)",
+      "source": "/local/cristo-rei",
+      "destination": "/_public/local-cristo-rei.html"
+    },
+    {
+      "source": "/local/jardim-botanico",
+      "destination": "/_public/local-jardim-botanico.html"
+    },
+    {
+      "source": "/local/hauer",
+      "destination": "/_public/local-hauer.html"
+    },
+    {
+      "source": "/local/hugo-lange",
+      "destination": "/_public/local-hugo-lange.html"
+    },
+    {
+      "source": "/local/juveve",
+      "destination": "/_public/local-juveve.html"
+    },
+    {
+      "source": "/local/alto-da-xv",
+      "destination": "/_public/local-alto-da-xv.html"
+    },
+    {
+      "source": "/local/prado-velho",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/novo-mundo",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/fanny",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/guaira",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/ecoville",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/campo-comprido",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/santa-felicidade",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/pilarzinho",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/boa-vista",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/bacacheri",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/taruma",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/jardim-das-americas",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/merces",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/sao-francisco",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/bom-retiro",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/centro-civico",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/ahu",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/alto-da-gloria",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/jardim-social",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/campina-do-siqueira",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/seminario",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/santa-quiteria",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/fazendinha",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/sitio-cercado",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/alto-boqueirao",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/bairro-alto",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/santa-candida",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/atuba",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/uberaba",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/campina-grande-do-sul",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/quatro-barras",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/campo-magro",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/balsa-nova",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/contenda",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/local/mandirituba",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/contato",
       "destination": "/index.html"
     }
   ]

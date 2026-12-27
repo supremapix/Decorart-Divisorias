@@ -66,8 +66,8 @@ const SiteLayout: React.FC = () => {
             />
             <Route path="/contato" element={<Home />} />
             
-            {/* Fallback para home */}
-            <Route path="*" element={<Home />} />
+            {/* Fallback para caminho desconhecido */}
+            <Route path="*" element={<section className="container mx-auto px-5 py-16"><h1 className="text-3xl font-black">Página não encontrada</h1><p className="mt-4">Consulte os serviços ou o diretório de localidades.</p><a className="inline-block mt-4 underline" href="/">Voltar ao início</a></section>} />
           </Routes>
         </main>
 

@@ -1334,7 +1334,7 @@ export const BAIRROS: string[] = [
   "Água Verde", "Batel", "Centro", "Rebouças", "Portão", "Capão Raso", 
   "CIC", "Boqueirão", "Xaxim", "Hauer", "Bigorrilho", "Cabral", 
   "Juvevê", "Alto da XV", "Cristo Rei", "Prado Velho", "Pinheirinho", 
-  "Novo Mundo", "Fanny", "Guaíra", "Ecoville", "Campo Comprido", 
+  "Novo Mundo", "Fanny", "Guaíra", "Ecoville", "Mossunguê", "Campo Comprido", 
   "Santa Felicidade", "Pilarzinho", "Boa Vista", "Bacacheri", "Tarumã", 
   "Jardim Botânico", "Jardim das Américas", "Cajuru", "Mercês", "São Francisco",
   "Bom Retiro", "Centro Cívico", "Ahú", "Alto da Glória", "Hugo Lange",

@@ -124,6 +124,131 @@
       "source": "/local/curitiba",
       "destination": "/divisorias-curitiba",
       "permanent": true
+    },
+    {
+      "source": "/local/%C3%A1gua-verde",
+      "destination": "/local/agua-verde",
+      "permanent": true
+    },
+    {
+      "source": "/local/rebou%C3%A7as",
+      "destination": "/local/reboucas",
+      "permanent": true
+    },
+    {
+      "source": "/local/s%C3%A3o-jos%C3%A9-dos-pinhais",
+      "destination": "/local/sao-jose-dos-pinhais",
+      "permanent": true
+    },
+    {
+      "source": "/local/arauc%C3%A1ria",
+      "destination": "/local/araucaria",
+      "permanent": true
+    },
+    {
+      "source": "/local/boqueir%C3%A3o",
+      "destination": "/local/boqueirao",
+      "permanent": true
+    },
+    {
+      "source": "/local/almirante-tamandar%C3%A9",
+      "destination": "/local/almirante-tamandare",
+      "permanent": true
+    },
+    {
+      "source": "/local/port%C3%A3o",
+      "destination": "/local/portao",
+      "permanent": true
+    },
+    {
+      "source": "/local/cap%C3%A3o-raso",
+      "destination": "/local/capao-raso",
+      "permanent": true
+    },
+    {
+      "source": "/local/juvev%C3%AA",
+      "destination": "/local/juveve",
+      "permanent": true
+    },
+    {
+      "source": "/local/gua%C3%ADra",
+      "destination": "/local/guaira",
+      "permanent": true
+    },
+    {
+      "source": "/local/tarum%C3%A3",
+      "destination": "/local/taruma",
+      "permanent": true
+    },
+    {
+      "source": "/local/jardim-bot%C3%A2nico",
+      "destination": "/local/jardim-botanico",
+      "permanent": true
+    },
+    {
+      "source": "/local/jardim-das-am%C3%A9ricas",
+      "destination": "/local/jardim-das-americas",
+      "permanent": true
+    },
+    {
+      "source": "/local/merc%C3%AAs",
+      "destination": "/local/merces",
+      "permanent": true
+    },
+    {
+      "source": "/local/s%C3%A3o-francisco",
+      "destination": "/local/sao-francisco",
+      "permanent": true
+    },
+    {
+      "source": "/local/centro-c%C3%ADvico",
+      "destination": "/local/centro-civico",
+      "permanent": true
+    },
+    {
+      "source": "/local/ah%C3%BA",
+      "destination": "/local/ahu",
+      "permanent": true
+    },
+    {
+      "source": "/local/alto-da-gl%C3%B3ria",
+      "destination": "/local/alto-da-gloria",
+      "permanent": true
+    },
+    {
+      "source": "/local/semin%C3%A1rio",
+      "destination": "/local/seminario",
+      "permanent": true
+    },
+    {
+      "source": "/local/santa-quit%C3%A9ria",
+      "destination": "/local/santa-quiteria",
+      "permanent": true
+    },
+    {
+      "source": "/local/s%C3%ADtio-cercado",
+      "destination": "/local/sitio-cercado",
+      "permanent": true
+    },
+    {
+      "source": "/local/alto-boqueir%C3%A3o",
+      "destination": "/local/alto-boqueirao",
+      "permanent": true
+    },
+    {
+      "source": "/local/santa-c%C3%A2ndida",
+      "destination": "/local/santa-candida",
+      "permanent": true
+    },
+    {
+      "source": "/local/mossunguê",
+      "destination": "/local/mossungue",
+      "permanent": true
+    },
+    {
+      "source": "/local/mossungu%C3%AA",
+      "destination": "/local/mossungue",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -497,7 +622,7 @@
     },
     {
       "source": "/local/novo-mundo",
-      "destination": "/index.html"
+      "destination": "/_public/local-novo-mundo.html"
     },
     {
       "source": "/local/fanny",
@@ -513,11 +638,11 @@
     },
     {
       "source": "/local/campo-comprido",
-      "destination": "/index.html"
+      "destination": "/_public/local-campo-comprido.html"
     },
     {
       "source": "/local/santa-felicidade",
-      "destination": "/index.html"
+      "destination": "/_public/local-santa-felicidade.html"
     },
     {
       "source": "/local/pilarzinho",
@@ -557,7 +682,7 @@
     },
     {
       "source": "/local/ahu",
-      "destination": "/index.html"
+      "destination": "/_public/local-ahu.html"
     },
     {
       "source": "/local/alto-da-gloria",
@@ -573,7 +698,7 @@
     },
     {
       "source": "/local/seminario",
-      "destination": "/index.html"
+      "destination": "/_public/local-seminario.html"
     },
     {
       "source": "/local/santa-quiteria",
@@ -634,6 +759,10 @@
     {
       "source": "/contato",
       "destination": "/index.html"
+    },
+    {
+      "source": "/local/mossungue",
+      "destination": "/_public/local-mossungue.html"
     }
   ]
 }

@@ -1264,6 +1264,154 @@ Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. A Dec
       resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
     }
     ]
+  },
+  {
+    slug: "divisoria-para-restaurante-e-lanchonete-curitiba",
+    titulo: "Divisória para Restaurante e Lanchonete em Curitiba: Salão, Cozinha e Estoque Organizados",
+    resumo: "Divisórias em restaurantes e lanchonetes em Curitiba: separar salão, cozinha, estoque e banheiros com Eucatex ou drywall e forro de PVC na cozinha, sem fechar o restaurante.",
+    conteudo: `Restaurante que mistura salão, fila do caixa e entra-e-sai da cozinha no mesmo espaço perde cliente sem perceber: mesa ao lado da porta do banheiro, estoque à vista de quem está almoçando, equipe cruzando o salão com bandeja no meio dos clientes. Em Curitiba, a divisória modular resolve essa organização sem fechar o restaurante para uma obra longa — e este guia mostra onde ela entra em restaurantes e lanchonetes.
+
+A Decorart Divisórias fornece e instala divisórias de Eucatex, drywall e forros modulares em Curitiba e na Região Metropolitana, com mais de 15 anos de tradição atendendo comércios, escritórios e empresas. Em Santa Felicidade, o bairro gastronômico da cidade, e nos demais polos de restaurantes e lanchonetes, o projeto costuma combinar divisória, porta e forro no mesmo orçamento.
+
+### 1. Onde as divisórias entram no restaurante e na lanchonete
+
+Os usos mais pedidos por restaurantes e lanchonetes são:
+
+- **Separação do salão:** criar um canto mais reservado para grupos e eventos, dividir o ambiente de mesas da área de espera e do caixa e dar privacidade às mesas sem fechar o salão.
+- **Cozinha e área de preparo fora da vista:** fechar a passagem entre cozinha e salão com divisória e porta completa, mantendo a circulação da equipe separada da circulação dos clientes.
+- **Estoque e área de apoio:** criar o depósito de bebidas, embalagens e produtos de limpeza em um canto do imóvel, com porta com fechadura, em vez de ocupar mesa ou corredor.
+- **Banheiros e vestiário da equipe:** separar o acesso aos banheiros do salão e criar o cantinho de troca e guarda de pertences dos funcionários.
+- **Escritório e caixa nos fundos:** a parte administrativa — computador, cofre e fechamento do dia — ganha uma salinha fechada no fundo do imóvel.
+
+### 2. Eucatex ou drywall no restaurante
+
+A divisória de Eucatex é modular, pré-acabada de fábrica, monta rápido e pode ser desmontada e reaproveitada se o restaurante mudar de ponto ou ampliar o salão. Para salão, estoque, apoio e escritório, ela costuma resolver com montagem limpa: em média, um ambiente comercial de 100m² pode ter suas divisórias instaladas em apenas 2 a 3 dias úteis.
+
+O drywall é fixo, tem acabamento idêntico ao de alvenaria e permite isolamento termoacústico com lã mineral. Ele entra onde o restaurante pede uma parede mais robusta e definitiva — por exemplo, separando o salão de um salão de eventos ou de um espaço vizinho barulhento.
+
+Na prática, os dois sistemas se combinam: Eucatex nas divisões que podem mudar com o crescimento do negócio e drywall nas separações definitivas.
+
+### 3. Forro de PVC na cozinha e forro modular no salão
+
+O teto faz parte do projeto. Na cozinha e nas áreas de preparo, o forro de PVC é leve, resistente à umidade e fácil de limpar — características que combinam com vapor, gordura e higienização frequente. No salão, o forro modular em PVC ou fibra mineral esconde fiação e dutos de ar-condicionado, recebe a iluminação das mesas e, nos sistemas removíveis, permite acessar o entreforro para manutenção sem quebra-quebra.
+
+Pensar divisória e forro juntos evita o erro de fechar as paredes e descobrir depois que a iluminação e o ar-condicionado do salão ficaram no lugar errado.
+
+### 4. Instalação sem fechar o restaurante
+
+A montagem das divisórias modulares é limpa e rápida, sem a poeira e o entulho de uma obra tradicional. Restaurantes costumam agendar a instalação para os dias de menor movimento ou para o período entre o almoço e o jantar, e a visita técnica gratuita em Curitiba define medidas, materiais e o melhor momento de executar — inclusive em imóveis alugados, onde a divisória modular pode ser removida ao fim do contrato.
+
+### O que informar para orçar o seu restaurante ou lanchonete
+
+Envie pelo WhatsApp as medidas do espaço, fotos do ambiente e informe: quais ambientes você precisa separar (salão, cozinha, estoque, banheiros, escritório), se as portas precisam de fechadura, se há área que pede isolamento de som e se o forro da cozinha ou do salão entra no projeto. Com isso, a equipe devolve o orçamento em poucas horas.
+
+### Como pedir o orçamento
+
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. A visita técnica em Curitiba é gratuita. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+    data: "29/12/2026",
+    dataISO: "2026-12-29",
+    imagem: "/assets/img/blog/divisoria-para-restaurante-e-lanchonete-curitiba.svg",
+    imagemAlt: "Restaurante em Curitiba com salão organizado por divisórias modulares e área de atendimento separada, com telefone e endereço da Decorart Divisórias no rodapé da imagem",
+    tempoLeitura: "5 min de leitura",
+    categoria: "Divisórias Comerciais",
+    faq: [
+    {
+      pergunta: "Quais ambientes do restaurante dá para separar com divisórias?",
+      resposta: "Salão e área de espera, passagem entre cozinha e salão, estoque e área de apoio, acesso aos banheiros, vestiário da equipe e o escritório/caixa nos fundos. O projeto sai da visita técnica gratuita em Curitiba, que avalia circulação de clientes e de equipe."
+    },
+    {
+      pergunta: "Eucatex ou drywall: qual usar no restaurante?",
+      resposta: "A divisória de Eucatex é modular, monta rápido e pode ser desmontada e reaproveitada se o restaurante mudar de ponto ou ampliar o salão. O drywall é fixo, com acabamento de alvenaria e isolamento termoacústico em lã mineral, indicado nas separações definitivas. Os dois costumam se combinar no mesmo projeto."
+    },
+    {
+      pergunta: "Qual forro usar na cozinha do restaurante?",
+      resposta: "O forro de PVC é leve, resistente à umidade e fácil de limpar, o que combina com vapor, gordura e higienização frequente. No salão, o forro modular em PVC ou fibra mineral esconde fiação e dutos e recebe a iluminação das mesas."
+    },
+    {
+      pergunta: "Preciso fechar o restaurante durante a instalação?",
+      resposta: "A montagem das divisórias modulares é limpa e rápida, sem poeira e entulho de obra tradicional. Restaurantes costumam agendar para os dias de menor movimento ou entre o almoço e o jantar, conforme definido na visita técnica."
+    },
+    {
+      pergunta: "Qual é a garantia da instalação?",
+      resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
+    }
+    ]
+  },
+  {
+    slug: "manutencao-e-troca-de-divisoria-eucatex-curitiba",
+    titulo: "Manutenção e Troca de Divisória Eucatex em Curitiba: Reformar ou Trocar?",
+    resumo: "Painel danificado, porta desalinhada ou ferragem frouxa na divisória de Eucatex em Curitiba: o que a manutenção resolve, quando trocar só painéis e portas e quando vale trocar o conjunto.",
+    conteudo: `Painel riscado, porta que não fecha mais direito, ferragem frouxa, um trecho da divisória danificado por uma batida de carrinho ou por umidade: divisória de Eucatex bem instalada dura muitos anos, mas o uso diário cobra manutenção — e a vantagem do sistema modular é que quase sempre dá para consertar só o que estragou, sem trocar a divisória inteira. Este guia explica o que a manutenção resolve, o que a troca de painéis resolve e quando vale mais a pena trocar o conjunto.
+
+A Decorart Divisórias fornece e instala divisórias de Eucatex em Curitiba e na Região Metropolitana, com mais de 15 anos de tradição, e o sistema modular que ela instala foi feito para isso: painéis, portas e perfis que se desmontam, se substituem e se reaproveitam.
+
+### 1. O que a manutenção de divisória Eucatex costuma resolver
+
+Os problemas mais comuns em divisórias existentes são localizados:
+
+- **Painel danificado:** furo, trinca, mancha de umidade ou desgaste em um trecho — troca-se só o painel afetado, mantendo o restante do conjunto.
+- **Porta com problema:** porta que arrasta, não fecha ou perdeu o alinhamento costuma pedir ajuste, troca de ferragens ou substituição da folha da porta.
+- **Ferragens e fechaduras:** dobradiças, fechaduras e trincos desgastados pelo abre-e-fecha diário são itens de troca simples dentro do sistema modular.
+- **Desalinhamento localizado:** um trecho fora de prumo depois de uma mudança de leiaute ou de uma batida mais forte pode ser realinhado na manutenção.
+
+Como os painéis são modulares e pré-acabados de fábrica, a troca de um painel ou de uma porta é um serviço limpo e rápido, sem a poeira e o entulho de uma obra tradicional — e sem parar o escritório ou a loja por dias.
+
+### 2. Reformar ou trocar: o que decide
+
+A manutenção vale a pena quando a estrutura está boa: perfis firmes, a maior parte dos painéis conservada e o leiaute ainda atendendo a empresa. Nesse caso, trocar os painéis e as portas danificados devolve o aspecto e o funcionamento do conjunto por uma fração do caminho de uma divisória nova.
+
+A troca do conjunto passa a fazer sentido quando:
+
+- **Os perfis estão comprometidos:** estrutura empenada ou danificada em vários trechos deixa de ser problema localizado.
+- **O leiaute mudou de vez:** a empresa cresceu, encolheu ou mudou o uso das salas — e aí o projeto novo pode reaproveitar parte dos painéis existentes em outras divisões.
+- **O dano é generalizado:** muitos painéis, portas e ferragens comprometidos ao mesmo tempo tornam a soma das trocas pouco vantajosa.
+- **O imóvel vai mudar:** em caso de mudança de endereço, a divisória modular pode ser desmontada e reaproveitada no novo espaço, com complementos apenas onde o leiaute novo pedir.
+
+A visita técnica gratuita em Curitiba avalia o estado dos perfis, dos painéis e das portas e indica, com base no que existe hoje, se o seu caso é de manutenção, de troca parcial ou de conjunto novo.
+
+### 3. Aproveite a manutenção para melhorar o conjunto
+
+Quem abre a divisória para consertar pode aproveitar o momento para corrigir o que sempre incomodou: incluir um visor de vidro simples, duplo ou temperado onde faltava luz, trocar uma porta comum por porta com fechadura na sala que virou arquivo, ou estender a divisória para criar uma sala a mais. Como o sistema é modular, esses complementos entram no mesmo serviço, sem recomeçar o projeto do zero.
+
+### 4. E a garantia?
+
+As instalações novas da Decorart têm garantia de 5 anos em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais. Na avaliação da visita técnica, a equipe informa o que a garantia cobre no seu caso e o que entra como manutenção do conjunto existente.
+
+### O que informar para avaliar a sua divisória
+
+Envie pelo WhatsApp fotos dos painéis, portas e trechos danificados, as medidas aproximadas da divisória e informe: quantos painéis ou portas estão com problema, se há desalinhamento e se você quer aproveitar para mudar algo no leiaute. Com isso, a equipe devolve a orientação e o orçamento em poucas horas.
+
+### Como pedir a avaliação
+
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. A visita técnica em Curitiba é gratuita. A Decorart atende Curitiba e a Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — com mais de 15 anos de tradição em divisórias para escritórios, comércios e empresas.`,
+    data: "29/12/2026",
+    dataISO: "2026-12-29",
+    imagem: "/assets/img/blog/manutencao-e-troca-de-divisoria-eucatex-curitiba.svg",
+    imagemAlt: "Divisória de Eucatex em escritório em Curitiba com painéis e porta completa alinhados, com telefone e endereço da Decorart Divisórias no rodapé da imagem",
+    tempoLeitura: "5 min de leitura",
+    categoria: "Divisórias Comerciais",
+    faq: [
+    {
+      pergunta: "Dá para trocar só um painel danificado da divisória de Eucatex?",
+      resposta: "Sim. O sistema é modular: painéis, portas e perfis se desmontam e se substituem de forma localizada. Um painel furado, trincado ou manchado por umidade pode ser trocado mantendo o restante do conjunto, em um serviço limpo e rápido."
+    },
+    {
+      pergunta: "Porta da divisória que não fecha tem conserto?",
+      resposta: "Na maioria dos casos, sim: ajuste de alinhamento, troca de ferragens e fechaduras ou substituição da folha da porta resolvem. A avaliação na visita técnica gratuita em Curitiba indica o que o seu caso pede."
+    },
+    {
+      pergunta: "Quando vale mais a pena trocar a divisória inteira?",
+      resposta: "Quando os perfis estão comprometidos em vários trechos, o dano é generalizado ou o leiaute mudou de vez. Se a empresa mudar de endereço, a divisória modular pode ser desmontada e reaproveitada no novo espaço, com complementos só onde o projeto novo pedir."
+    },
+    {
+      pergunta: "Posso aproveitar a manutenção para mudar o leiaute?",
+      resposta: "Pode. Como o sistema é modular, dá para incluir visor de vidro simples, duplo ou temperado, porta com fechadura ou estender a divisória para criar uma sala a mais no mesmo serviço, sem recomeçar o projeto do zero."
+    },
+    {
+      pergunta: "A manutenção tem garantia?",
+      resposta: "As instalações novas da Decorart têm garantia de 5 anos em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais. Na visita técnica, a equipe informa o que a garantia cobre no seu caso e o que entra como manutenção do conjunto existente."
+    }
+    ]
   }
 ];
 

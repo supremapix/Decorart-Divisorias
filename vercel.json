@@ -774,7 +774,7 @@
     },
     {
       "source": "/local/prado-velho",
-      "destination": "/index.html"
+      "destination": "/_public/local-prado-velho.html"
     },
     {
       "source": "/local/novo-mundo",
@@ -782,11 +782,11 @@
     },
     {
       "source": "/local/fanny",
-      "destination": "/index.html"
+      "destination": "/_public/local-fanny.html"
     },
     {
       "source": "/local/guaira",
-      "destination": "/index.html"
+      "destination": "/_public/local-guaira.html"
     },
     {
       "source": "/local/ecoville",
@@ -814,15 +814,15 @@
     },
     {
       "source": "/local/taruma",
-      "destination": "/index.html"
+      "destination": "/_public/local-taruma.html"
     },
     {
       "source": "/local/jardim-das-americas",
-      "destination": "/index.html"
+      "destination": "/_public/local-jardim-das-americas.html"
     },
     {
       "source": "/local/merces",
-      "destination": "/index.html"
+      "destination": "/_public/local-merces.html"
     },
     {
       "source": "/local/sao-francisco",

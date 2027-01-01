@@ -1412,6 +1412,150 @@ Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. A vis
       resposta: "As instalações novas da Decorart têm garantia de 5 anos em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais. Na visita técnica, a equipe informa o que a garantia cobre no seu caso e o que entra como manutenção do conjunto existente."
     }
     ]
+  },
+  {
+    slug: "divisoria-para-salao-de-beleza-e-barbearia-curitiba",
+    titulo: "Divisória para Salão de Beleza e Barbearia em Curitiba: Recepção, Sala Reservada e Estoque",
+    resumo: "Divisórias em salões de beleza e barbearias em Curitiba: separar recepção, sala reservada de procedimentos, estoque e novas estações de trabalho com Eucatex ou drywall, sem fechar o salão.",
+    conteudo: `Salão de beleza e barbearia vivem de agenda cheia e de cliente que volta — e o espaço precisa acompanhar esse ritmo: recepção que organiza a espera, bancadas com privacidade, uma salinha para procedimentos mais reservados, estoque de produtos fora da vista e, quando o salão cresce, novas estações de trabalho sem fechar as portas para reformar. Em Curitiba, a divisória modular resolve essa organização com montagem limpa e rápida, e este guia mostra onde ela entra em salões e barbearias.
+
+A Decorart Divisórias fornece e instala divisórias de Eucatex, drywall e forros modulares em Curitiba e na Região Metropolitana, com mais de 15 anos de tradição atendendo comércios, escritórios e empresas. No Batel, no Água Verde, no Portão e nos demais bairros com comércio de beleza forte, o projeto costuma combinar divisória, porta, visor e forro no mesmo orçamento.
+
+### 1. Onde as divisórias entram no salão e na barbearia
+
+Os usos mais pedidos por salões e barbearias são:
+
+- **Recepção e espera separadas das bancadas:** quem chega não atravessa a área de atendimento, e quem está sendo atendido não fica exposto à porta da rua.
+- **Sala reservada para procedimentos:** depilação, estética, maquiagem definitiva, massagem ou atendimento de noivas pedem um ambiente fechado, com porta completa — a divisória cria essa sala sem obra de alvenaria.
+- **Estoque e copa fora da vista:** produtos, toalhas, equipamentos e a copa da equipe ganham um fechamento próprio, com porta com fechadura, em vez de prateleiras à vista dos clientes.
+- **Novas estações de trabalho:** quando entra mais um profissional, a divisória reorganiza o salão e cria bancadas novas mantendo a circulação livre.
+- **Escritório e caixa nos fundos:** computador, fechamento do dia e documentos ganham uma salinha fechada no fundo do imóvel.
+
+### 2. Eucatex ou drywall no salão de beleza
+
+A divisória de Eucatex é modular, pré-acabada de fábrica, monta rápido e pode ser desmontada e reaproveitada se o salão mudar de ponto ou ampliar o espaço. Para recepção, estoque, copa e estações de trabalho, ela costuma resolver com montagem limpa: em média, um ambiente comercial de 100m² pode ter suas divisórias instaladas em apenas 2 a 3 dias úteis.
+
+O drywall é fixo, tem acabamento idêntico ao de alvenaria e permite isolamento termoacústico com lã mineral. Ele entra onde o salão pede mais reserva de som e um fechamento definitivo — por exemplo, na sala de procedimentos reservados ou separando o salão de um espaço vizinho barulhento.
+
+Na prática, os dois sistemas se combinam: Eucatex nas divisões que podem mudar com o crescimento do negócio e drywall nas separações definitivas.
+
+### 3. Visor de vidro, porta e forro no projeto
+
+O visor de vidro simples, duplo ou temperado mantém a luz natural circulando e dá sensação de amplitude — muito usado entre a recepção e a área de bancadas. Já a sala reservada pede painel fechado e porta completa combinando com os painéis, com fechadura quando há produtos e equipamentos guardados.
+
+O teto faz parte do projeto: o forro modular em PVC ou fibra mineral esconde fiação e dutos de ar-condicionado, recebe a iluminação das bancadas e, nos sistemas removíveis, permite acessar o entreforro para manutenção sem quebra-quebra. Pensar divisória e forro juntos evita fechar as paredes e descobrir depois que a iluminação de trabalho ficou no lugar errado.
+
+### 4. Instalação sem fechar o salão
+
+A montagem das divisórias modulares é limpa e rápida, sem a poeira e o entulho de uma obra tradicional — ponto crítico em salão, onde poeira e produto químico não combinam. Salões costumam agendar a instalação para os dias de menor movimento, e a visita técnica gratuita em Curitiba define medidas, materiais e o melhor momento de executar — inclusive em imóveis alugados, onde a divisória modular pode ser removida ao fim do contrato.
+
+### O que informar para orçar o seu salão ou barbearia
+
+Envie pelo WhatsApp as medidas do espaço, fotos do ambiente e informe: quais ambientes você precisa separar (recepção, sala reservada, estoque, copa, escritório), quantas estações de trabalho novas pretende criar, se as portas precisam de fechadura, se há sala que pede isolamento de som e se o forro entra no projeto. Com isso, a equipe devolve o orçamento em poucas horas.
+
+### Como pedir o orçamento
+
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. A visita técnica em Curitiba é gratuita. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+    data: "01/01/2027",
+    dataISO: "2027-01-01",
+    imagem: "/assets/img/blog/divisoria-para-salao-de-beleza-e-barbearia-curitiba.svg",
+    imagemAlt: "Salão de beleza em Curitiba com recepção e bancadas organizadas por divisórias modulares, com telefone e endereço da Decorart Divisórias no rodapé da imagem",
+    tempoLeitura: "5 min de leitura",
+    categoria: "Divisórias Comerciais",
+    faq: [
+    {
+      pergunta: "Quais ambientes do salão dá para separar com divisórias?",
+      resposta: "Recepção e espera, sala reservada para procedimentos, estoque e copa fora da vista dos clientes, novas estações de trabalho e o escritório/caixa nos fundos. O projeto sai da visita técnica gratuita em Curitiba, que avalia a circulação de clientes e equipe."
+    },
+    {
+      pergunta: "Eucatex ou drywall: qual usar no salão de beleza?",
+      resposta: "A divisória de Eucatex é modular, monta rápido e pode ser desmontada e reaproveitada se o salão mudar de ponto ou ampliar o espaço. O drywall é fixo, com acabamento de alvenaria e isolamento termoacústico em lã mineral, indicado na sala de procedimentos reservados e nas separações definitivas."
+    },
+    {
+      pergunta: "Dá para ter visor de vidro na divisória do salão?",
+      resposta: "Sim. O visor de vidro simples, duplo ou temperado mantém a luz natural e a sensação de amplitude entre a recepção e as bancadas. Na sala reservada, o indicado é painel fechado com porta completa e fechadura."
+    },
+    {
+      pergunta: "Preciso fechar o salão durante a instalação?",
+      resposta: "A montagem das divisórias modulares é limpa e rápida, sem poeira e entulho de obra tradicional. Salões costumam agendar para os dias de menor movimento, conforme definido na visita técnica."
+    },
+    {
+      pergunta: "Qual é a garantia da instalação?",
+      resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
+    }
+    ]
+  },
+  {
+    slug: "divisoria-para-academia-e-studio-curitiba",
+    titulo: "Divisória para Academia e Studio em Curitiba: Recepção, Avaliação e Sala de Aula Separadas",
+    resumo: "Divisórias em academias e studios em Curitiba: separar recepção, sala de avaliação física, sala de aula coletiva, vestiários e estoque com Eucatex ou drywall acústico, sem parar a academia.",
+    conteudo: `Academia e studio vivem de horários de pico: recepção com fila na hora do check-in, alunos circulando entre os aparelhos, aula acontecendo ao lado da área de musculação e a avaliação física pedindo uma salinha reservada. Quando tudo isso divide o mesmo espaço aberto, o ambiente fica confuso e barulhento. Em Curitiba, a divisória modular organiza a academia sem interditar o espaço para uma obra longa — e este guia mostra onde ela entra em academias, studios de pilates, funcional e personal.
+
+A Decorart Divisórias fornece e instala divisórias de Eucatex, drywall e forros modulares em Curitiba e na Região Metropolitana, com mais de 15 anos de tradição atendendo comércios, escritórios e empresas. O projeto costuma combinar divisória, porta, visor e forro no mesmo orçamento, pensado para o fluxo de alunos e equipe.
+
+### 1. Onde as divisórias entram na academia e no studio
+
+Os usos mais pedidos por academias e studios são:
+
+- **Recepção e atendimento separados da área de treino:** check-in, venda de planos e espera de acompanhantes fora do fluxo de quem está treinando.
+- **Sala de avaliação física reservada:** medidas, anamnese e conversa sobre objetivos pedem privacidade — uma salinha fechada com porta completa resolve sem obra de alvenaria.
+- **Sala de aula coletiva separada:** spinning, funcional, dança ou pilates em ambiente próprio, sem disputar espaço e som com a musculação.
+- **Vestiários e área da equipe:** fechamento para troca de roupa, guarda de pertences e o cantinho administrativo da equipe.
+- **Estoque e escritório nos fundos:** produtos, materiais de aula e a parte administrativa ganham um espaço fechado, com porta com fechadura.
+
+### 2. Eucatex ou drywall na academia
+
+A divisória de Eucatex é modular, pré-acabada de fábrica, monta rápido e pode ser desmontada e reaproveitada se a academia mudar de ponto ou ampliar a área. Para recepção, estoque, escritório e vestiários, ela costuma resolver com montagem limpa: em média, um ambiente comercial de 100m² pode ter suas divisórias instaladas em apenas 2 a 3 dias úteis.
+
+O drywall é fixo, tem acabamento idêntico ao de alvenaria e permite isolamento termoacústico com lã mineral. Ele é o sistema indicado onde o som é o problema: a sala de aula coletiva ao lado da musculação, ou a sala de avaliação que precisa de conversa reservada. Em academias de condomínio e studios em prédios comerciais, esse cuidado com o som também protege a relação com os vizinhos.
+
+Na prática, os dois sistemas se combinam: Eucatex nas divisões que podem mudar com o crescimento da academia e drywall nas separações que pedem isolamento de som.
+
+### 3. Visor de vidro, ventilação e forro
+
+O visor de vidro simples, duplo ou temperado permite que a equipe acompanhe a sala de aula e a área de treino a partir da recepção, mantendo a luz natural circulando. Nas salas de avaliação e vestiários, o painel fechado e a porta completa garantem a privacidade.
+
+O teto faz parte do projeto: o forro modular em PVC ou fibra mineral esconde fiação, dutos de ar-condicionado e som, recebe a iluminação dos ambientes e, nos sistemas removíveis, permite acessar o entreforro para manutenção sem quebra-quebra. Em áreas úmidas de apoio, o forro de PVC é leve, resistente à umidade e fácil de limpar. Pensar divisória e forro juntos evita fechar as paredes e descobrir depois que iluminação, som e ar-condicionado ficaram nos lugares errados.
+
+### 4. Instalação sem parar a academia
+
+A montagem das divisórias modulares é limpa e rápida, sem a poeira e o entulho de uma obra tradicional. Academias costumam agendar a instalação para os horários de menor movimento ou para o dia de fechamento semanal, e a visita técnica gratuita em Curitiba define medidas, materiais e o melhor momento de executar — inclusive em imóveis alugados, onde a divisória modular pode ser removida ao fim do contrato.
+
+### O que informar para orçar a sua academia ou studio
+
+Envie pelo WhatsApp as medidas do espaço, fotos do ambiente e informe: quais ambientes você precisa separar (recepção, avaliação, aula coletiva, vestiários, estoque, escritório), se há sala que pede isolamento de som, se as portas precisam de fechadura e se o forro entra no projeto. Com isso, a equipe devolve o orçamento em poucas horas.
+
+### Como pedir o orçamento
+
+Entre em contato via WhatsApp (41) 99926-7150 ou telefone (41) 99967-8730. A visita técnica em Curitiba é gratuita. Todas as instalações da Decorart em Curitiba e na Região Metropolitana — São José dos Pinhais, Pinhais, Colombo, Araucária, Campo Largo e Fazenda Rio Grande — têm garantia de 5 anos, cobrindo alinhamento, estrutura e materiais.`,
+    data: "01/01/2027",
+    dataISO: "2027-01-01",
+    imagem: "/assets/img/blog/divisoria-para-academia-e-studio-curitiba.svg",
+    imagemAlt: "Academia em Curitiba com recepção e sala de aula separadas por divisórias modulares com visor de vidro, com telefone e endereço da Decorart Divisórias no rodapé da imagem",
+    tempoLeitura: "5 min de leitura",
+    categoria: "Divisórias Comerciais",
+    faq: [
+    {
+      pergunta: "Quais ambientes da academia dá para separar com divisórias?",
+      resposta: "Recepção e atendimento, sala de avaliação física reservada, sala de aula coletiva, vestiários e área da equipe, estoque e escritório nos fundos. O projeto sai da visita técnica gratuita em Curitiba, que avalia o fluxo de alunos e equipe."
+    },
+    {
+      pergunta: "Como reduzir o som da sala de aula ao lado da musculação?",
+      resposta: "Com drywall e isolamento termoacústico em lã mineral, porta completa bem ajustada e forro fechando o teto da sala. É o sistema indicado onde o som é o problema, como aula coletiva ao lado da área de treino e sala de avaliação reservada."
+    },
+    {
+      pergunta: "A divisória de Eucatex serve para academia?",
+      resposta: "Sim, para recepção, estoque, escritório e vestiários. Ela é modular, monta rápido e pode ser desmontada e reaproveitada se a academia mudar de ponto ou ampliar a área. Onde o isolamento de som é prioridade, entra o drywall acústico."
+    },
+    {
+      pergunta: "Preciso parar a academia durante a instalação?",
+      resposta: "A montagem das divisórias modulares é limpa e rápida, sem poeira e entulho de obra tradicional. Academias costumam agendar para os horários de menor movimento ou para o dia de fechamento semanal, conforme definido na visita técnica."
+    },
+    {
+      pergunta: "Qual é a garantia da instalação?",
+      resposta: "A Decorart oferece garantia de 5 anos em todas as instalações em Curitiba e na Região Metropolitana, cobrindo alinhamento, estrutura e materiais."
+    }
+    ]
   }
 ];
 
